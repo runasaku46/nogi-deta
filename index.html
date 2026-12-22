@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOGIZAKA46 SONG & FORMATION ARCHIVE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #110e1b;
+      --bg-glow: #2b1246;
+      --glass: rgba(255, 255, 255, 0.055);
+      --glass-hover: rgba(255, 255, 255, 0.1);
+      --border: rgba(255, 255, 255, 0.12);
+      --border-accent: rgba(192, 132, 252, 0.55);
+      --text-main: #f8f6fc;
+      --text-sub: #b3abc6;
+      --purple-main: #8b2fc9;
+      --purple-light: #d8b4fe;
+      --gold: #eab308;
+      --gold-soft: rgba(234, 179, 8, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans JP', sans-serif;
+      background:
+        radial-gradient(circle at 18% 0%, var(--bg-glow) 0%, transparent 48%),
+        radial-gradient(circle at 85% 15%, #1e1338 0%, transparent 45%),
+        var(--bg-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 28px 16px 72px;
+      line-height: 1.5;
+    }
+
+    .container { max-width: 960px; margin: 0 auto; }
+
+    header { text-align: center; margin-bottom: 24px; }
+    .eyebrow {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--purple-light);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', 'Noto Sans JP', serif;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      margin: 0 0 6px;
+      letter-spacing: 0.04em;
+      background: linear-gradient(135deg, #ffffff 30%, #e9d5ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle { color: var(--text-sub); font-size: 0.88rem; }
+
+    .panel {
+      background: rgba(20, 16, 33, 0.75);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 780px) {
+      .search-row { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 520px) {
+      .search-row { grid-template-columns: 1fr; }
+    }
+
+    input[type="text"], select {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 10px 14px;
+      border-radius: 11px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    input[type="text"]:focus, select:focus { border-color: var(--border-accent); }
+    option { background: #1b162b; color: var(--text-main); }
+
+    .filter-label {
+      font-size: 0.75rem;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .chip:hover { background: rgba(255, 255, 255, 0.12); color: var(--text-main); }
+    .chip.active {
+      background: linear-gradient(135deg, #7e22ce, #9333ea);
+      border-color: #c084fc;
+      color: #ffffff;
+      font-weight: 700;
+      box-shadow: 0 2px 10px rgba(147, 51, 234, 0.4);
+    }
+
+    .kana-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .kana-btn {
+      min-width: 34px;
+      height: 32px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-sub);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+    .kana-btn:hover { border-color: var(--border-accent); color: var(--text-main); }
+    .kana-btn.active {
+      background: #f5f3fa;
+      color: #161124;
+      border-color: #ffffff;
+      font-weight: 700;
+    }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      color: var(--text-sub);
+    }
+    .count-num {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--purple-light);
+      font-size: 1rem;
+    }
+    .reset-link {
+      background: none;
+      border: none;
+      color: var(--purple-light);
+      text-decoration: underline;
+      cursor: pointer;
+      font-size: 0.82rem;
+      padding: 0;
+    }
+
+    .song-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 12px;
+    }
+    .song-card {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 15px 16px;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .song-card:hover {
+      transform: translateY(-2px);
+      background: var(--glass-hover);
+      border-color: var(--border-accent);
+    }
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+    .tag {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(147, 51, 234, 0.24);
+      border: 1px solid rgba(192, 132, 252, 0.3);
+      color: #f3e8ff;
+    }
+    .tag.year {
+      background: rgba(250, 204, 21, 0.14);
+      border-color: rgba(250, 204, 21, 0.32);
+      color: #fef08a;
+    }
+    .tag.gundan {
+      background: rgba(236, 72, 153, 0.2);
+      border-color: rgba(244, 114, 182, 0.35);
+      color: #fbcfe8;
+    }
+    .tag.gen {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(125, 211, 252, 0.3);
+      color: #e0f2fe;
+    }
+    .song-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+      letter-spacing: 0.01em;
+    }
+    .song-kana {
+      font-size: 0.73rem;
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+    .card-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      padding-top: 8px;
+      font-size: 0.8rem;
+      color: var(--text-sub);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .center-name { color: #fde047; font-weight: 500; text-align: right; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 4, 12, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: linear-gradient(165deg, #211936 0%, #141022 100%);
+      border: 1px solid rgba(216, 180, 254, 0.28);
+      border-radius: 22px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 26px 22px 30px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .close-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .close-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .stage-box {
+      margin-top: 18px;
+      padding: 16px 12px 20px;
+      border-radius: 16px;
+      background: rgba(0, 0, 0, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .stage-front-bar {
+      margin-top: 18px;
+      text-align: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      color: var(--purple-light);
+      border-top: 2px solid rgba(192, 132, 252, 0.45);
+      padding-top: 6px;
+    }
+    .row-label {
+      font-size: 0.74rem;
+      color: var(--text-sub);
+      text-align: center;
+      margin: 12px 0 6px;
+    }
+    .formation-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: nowrap;
+      padding: 4px 2px;
+    }
+    .member-pill {
+      flex: 0 1 76px;
+      min-width: 0;
+      padding: 5px 3px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.74rem;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    } 
+    .member-pill.center {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: #fef08a;
+      font-weight: 700;
+      box-shadow: 0 0 14px rgba(234, 179, 8, 0.22);
+    }
+    .empty-state {
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--text-sub);
+      grid-column: 1 / -1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">NOGIZAKA46 DISCOGRAPHY &amp; FORMATION</div>
+      <h1>乃木坂46 楽曲・フォーメーション図鑑</h1>
+      <div class="subtitle">あ〜ん順一覧 ／ 曲名をタップするとステージフォーメーションを表示</div>
+    </header>
+
+    <section class="panel">
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="曲名・年・メンバー名で検索..." />
+        <select id="yearSelect">
+          <option value="all">年：すべて</option>
+        </select>
+        <select id="genSelect">
+          <option value="all">期別：すべて</option>
+          <option value="1期生">1期生</option>
+          <option value="2期生">2期生</option>
+          <option value="3期生">3期生</option>
+          <option value="4期生">4期生</option>
+          <option value="5期生">5期生</option>
+          <option value="6期生">6期生</option>
+        </select>
+        <select id="gundanSelect">
+          <option value="all">軍団・ユニット：すべて</option>
+          <option value="さゆりんご軍団">さゆりんご軍団</option>
+          <option value="真夏さんリスペクト軍団">真夏さんリスペクト軍団</option>
+          <option value="若様軍団">若様軍団</option>
+          <option value="犬メン">犬メン</option>
+          <option value="スイカ">スイカ</option>
+          <option value="チューリップ">チューリップ</option>
+          <option value="女子校カルテット">女子校カルテット</option>
+          <option value="からあげ姉妹">からあげ姉妹</option>
+          <option value="サンクエトワール">サンクエトワール</option>
+        </select>
+      </div>
+
+      <div class="filter-label">
+        <span>楽曲区分で絞り込み</span>
+      </div>
+      <div class="chip-group" id="categoryChips">
+        <button class="chip active" data-cat="all">すべて</button>
+        <button class="chip" data-cat="表題曲">表題曲</button>
+        <button class="chip" data-cat="アンダー">アンダー曲</button>
+        <button class="chip" data-cat="期別曲">期別曲</button>
+        <button class="chip" data-cat="軍団">軍団曲</button>
+        <button class="chip" data-cat="ユニット・ソロ">ユニット・ソロ</button>
+        <button class="chip" data-cat="カップリング・アルバム">その他c/w・アルバム</button>
+      </div>
+
+      <div class="filter-label">
+        <span>あ〜ん順（頭文字ジャンプ）</span>
+      </div>
+      <div class="kana-bar" id="kanaBar"></div>
+    </section>
+
+    <div class="status-bar">
+      <div>表示中：<span id="songCount" class="count-num">0</span> 曲</div>
+      <button id="resetBtn" class="reset-link">条件をすべてリセット</button>
+    </div>
+
+    <main id="songGrid" class="song-grid"></main>
+  </div>
+
+  <div id="modalBackdrop" class="modal-backdrop">
+    <div class="modal">
+      <button id="closeModal" class="close-btn">✕ 閉じる</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="songs_with_total.js"></script>
+
+  <script>
+    const songListData = typeof songs !== "undefined" ? songs : [];
+
+    const kanaRows = [
+      { label: "全", chars: null },
+      { label: "あ", chars: "あいうえおぁぃぅぇぉ" },
+      { label: "か", chars: "かきくけこがぎぐげご" },
+      { label: "さ", chars: "さしすせそざじずぜぞ" },
+      { label: "た", chars: "たちつてとだぢづでど" },
+      { label: "な", chars: "なにぬねの" },
+      { label: "は", chars: "はひふへほばびぶべぼぱぴぷぺぽ" },
+      { label: "ま", chars: "まみむめも" },
+      { label: "や", chars: "やゆよゃゅょ" },
+      { label: "ら", chars: "らりるれろ" },
+      { label: "わ", chars: "わをん" }
+    ];
+
+    let state = {
+      search: "",
+      year: "all",
+      category: "all",
+      gen: "all",
+      gundan: "all",
+      kanaRow: "全"
+    };
+
+    const songGrid = document.getElementById("songGrid");
+    const songCount = document.getElementById("songCount");
+    const searchInput = document.getElementById("searchInput");
+    const yearSelect = document.getElementById("yearSelect");
+    const genSelect = document.getElementById("genSelect");
+    const gundanSelect = document.getElementById("gundanSelect");
+    const categoryChips = document.getElementById("categoryChips");
+    const kanaBar = document.getElementById("kanaBar");
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalContent = document.getElementById("modalContent");
+
+    // 年のプルダウンを songs.js のデータから自動作成
+    function initYearSelect() {
+      const years = [...new Set(
+        songListData
+          .map(s => String(s.year || "").trim())
+          .filter(Boolean)
+      )].sort((a, b) => a.localeCompare(b, "ja"));
+
+      yearSelect.innerHTML = `<option value="all">年：すべて</option>` +
+        years.map(y => `<option value="${y}">${y}</option>`).join("");
+    }
+
+    function initKanaBar() {
+      kanaBar.innerHTML = kanaRows.map(r => `
+        <button class="kana-btn ${r.label === state.kanaRow ? "active" : ""}" data-row="${r.label}">
+          ${r.label}
+        </button>
+      `).join("");
+
+      kanaBar.querySelectorAll(".kana-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.kanaRow = btn.dataset.row;
+          kanaBar.querySelectorAll(".kana-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          render();
+        });
+      });
+    }
+
+    function matchesKanaRow(kana, rowLabel) {
+      if (rowLabel === "全") return true;
+      const target = kanaRows.find(r => r.label === rowLabel);
+      if (!target || !kana) return true;
+      const firstChar = kana.trim().charAt(0);
+      return target.chars.includes(firstChar);
+    }
+
+    function render() {
+      const q = state.search.trim().toLowerCase();
+
+      const filtered = songListData
+        .filter(song => {
+          if (state.year !== "all" && String(song.year || "") !== state.year) return false;
+          if (state.category !== "all" && song.category !== state.category) return false;
+          if (state.gen !== "all" && !(song.generations || []).includes(state.gen)) return false;
+          if (state.gundan !== "all" && song.gundan !== state.gundan) return false;
+          if (!matchesKanaRow(song.kana, state.kanaRow)) return false;
+
+          if (q) {
+            const membersText = (song.formation || []).flat().join(" ").toLowerCase();
+            const hit =
+              song.title.toLowerCase().includes(q) ||
+              song.kana.toLowerCase().includes(q) ||
+              String(song.year || "").toLowerCase().includes(q) ||
+              (song.release || "").toLowerCase().includes(q) ||
+              (song.gundan || "").toLowerCase().includes(q) ||
+              membersText.includes(q);
+            if (!hit) return false;
+          }
+          return true;
+        })
+        .sort((a, b) => a.kana.localeCompare(b.kana, "ja"));
+
+      songCount.textContent = filtered.length;
+
+      if (songListData.length === 0) {
+        songGrid.innerHTML = `<div class="empty-state">同じフォルダ内に <strong>songs.js</strong> が見つかりません。<br>手順に沿って songs.js を作成してください。</div>`;
+        return;
+      }
+
+      if (filtered.length === 0) {
+        songGrid.innerHTML = `<div class="empty-state">条件に一致する楽曲が見つかりませんでした。<br>絞り込み条件を変更してみてください。</div>`;
+        return;
+      }
+
+      songGrid.innerHTML = filtered.map((song, idx) => {
+        const yearTag = song.year ? `<span class="tag year">${song.year}</span>` : "";
+        const genTags = (song.generations || []).map(g => `<span class="tag gen">${g}</span>`).join("");
+        const gundanTag = song.gundan ? `<span class="tag gundan">${song.gundan}</span>` : "";
+        const centerLabel = (song.center && song.center.length) ? `★ ${song.center.join("・")}` : "全員 / ユニット";
+        return `
+          <article class="song-card" data-idx="${idx}">
+            <div>
+              <div class="card-top">
+                ${yearTag}
+                <span class="tag">${song.category}</span>
+                ${genTags}
+                ${gundanTag}
+              </div>
+              <div class="song-title">${song.title}</div>              
+            </div>
+            <div class="card-footer">
+              <span>${song.release || ""}</span>
+              <span class="center-name">${centerLabel}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      songGrid.querySelectorAll(".song-card").forEach(card => {
+        card.addEventListener("click", () => {
+          openModal(filtered[Number(card.dataset.idx)]);
+        });
+      });
+    }
+
+  function openModal(song) {
+      const formationData = song.formation || [];
+      const totalRows = formationData.length;
+      const rowsHtml = [...formationData]
+        .reverse()
+        .map((rowMembers, revIdx) => {
+          const actualRowNumber = totalRows - revIdx;
+          const label = actualRowNumber === 1 ? "1列目（フロント）" : `${actualRowNumber}列目`;
+          const mid = (rowMembers.length - 1) / 2;
+
+          const pills = rowMembers.map((member, idx) => {
+            const isCenter = (song.center || []).includes(member);
+            // 中央からの距離に応じて少し上にずらし、扇形（アーチ）を作る
+            const distFromCenter = Math.abs(idx - mid);
+            const archOffsetY = -Math.max(0, (mid - distFromCenter) * 4);
+            return `<span class="member-pill ${isCenter ? "center" : ""}" style="transform: translateY(${archOffsetY}px);">${isCenter ? "★ " : ""}${member}</span>`;
+          }).join("");
+
+          return `<div class="row-label">${label}</div><div class="formation-row">${pills}</div>`;
+        })
+        .join("");
+
+      const genText = (song.generations || []).join(" / ");
+      const centerLabel = (song.center && song.center.length) ? song.center.join("・") : "全員・ユニット";
+      const totalNum = Number(song.total);
+      const totalText = (song.total !== undefined && song.total !== null && song.total !== "" && !Number.isNaN(totalNum))
+        ? `総人数：${totalNum}名`
+        : "";
+      const metaParts = [
+        song.year ? `年：${song.year}` : "",
+        `センター：<span class="center-name">${centerLabel}</span>`,
+        totalText
+      ].filter(Boolean);
+
+      modalContent.innerHTML = `
+        <div class="card-top">
+          ${song.year ? `<span class="tag year">${song.year}</span>` : ""}
+          <span class="tag">${song.category}</span>
+          ${song.release ? `<span class="tag">${song.release}</span>` : ""}
+          ${genText ? `<span class="tag gen">${genText}</span>` : ""}
+          ${song.gundan ? `<span class="tag gundan">${song.gundan}</span>` : ""}
+        </div>
+        <h2 style="margin: 6px 0 2px; font-size: 1.45rem;">${song.title}</h2>
+        <div style="font-size: 0.82rem; color: var(--text-sub); margin-bottom: 10px;">
+          ${metaParts.join(" ／ ")}
+        </div>
+        <div class="stage-box">
+          ${rowsHtml || '<div style="text-align:center;color:var(--text-sub);">フォーメーション情報準備中</div>'}
+          <div class="stage-front-bar">▲ STAGE FRONT（客席側） ▲</div>
+        </div>
+      `;
+      modalBackdrop.classList.add("open");
+    } 
+     searchInput.addEventListener("input", e => {
+      state.search = e.target.value;
+      render();
+    });
+    yearSelect.addEventListener("change", e => {
+      state.year = e.target.value;
+      render();
+    });
+    genSelect.addEventListener("change", e => {
+      state.gen = e.target.value;
+      render();
+    });
+    gundanSelect.addEventListener("change", e => {
+      state.gundan = e.target.value;
+      render();
+    });
+    categoryChips.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        state.category = chip.dataset.cat;
+        categoryChips.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+        chip.classList.add("active");
+        render();
+      });
+    });
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      state = { search: "", year: "all", category: "all", gen: "all", gundan: "all", kanaRow: "全" };
+      searchInput.value = "";
+      yearSelect.value = "all";
+      genSelect.value = "all";
+      gundanSelect.value = "all";
+      categoryChips.querySelectorAll(".chip").forEach(c => {
+        c.classList.toggle("active", c.dataset.cat === "all");
+      });
+      initKanaBar();
+      render();
+    });
+    document.getElementById("closeModal").addEventListener("click", () => {
+      modalBackdrop.classList.remove("open");
+    });
+    modalBackdrop.addEventListener("click", e => {
+      if (e.target === modalBackdrop) modalBackdrop.classList.remove("open");
+    });
+
+    initYearSelect();
+    initKanaBar();
+    render();
+  </script>
+</body>
+</html>
