@@ -4,7 +4,7 @@ const songs = [
     "kana": "ぐるぐるかーてん",
     "year": "2012年",
     "category": "表題曲",
-    "release": "1st Single",
+    "release": "1st ぐるぐるカーテン",
     "generations": [
       "1期生"
     ],
@@ -42,7 +42,7 @@ const songs = [
     "title": "左胸の勇気",
     "kana": "ひだりむねのゆうき",
     "category": "アンダー",
-    "release": "1st Single c/w",
+    "release": "1st ぐるぐるカーテン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -80,7 +80,7 @@ const songs = [
     "title": "乃木坂の詩",
     "kana": "のぎざかのうた",
     "category": "カップリング・アルバム",
-    "release": "1st Single c/w",
+    "release": "1st ぐるぐるカーテン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -100,7 +100,7 @@ const songs = [
     "title": "会いたかったかもしれない",
     "kana": "あいたかったかもしれない",
     "category": "カップリング・アルバム",
-    "release": "1st Single c/w",
+    "release": "1st ぐるぐるカーテン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -120,7 +120,7 @@ const songs = [
     "title": "失いたくないから",
     "kana": "うしないたくないから",
     "category": "カップリング・アルバム",
-    "release": "1st Single c/w",
+    "release": "1st ぐるぐるカーテン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -160,7 +160,7 @@ const songs = [
     "title": "白い雲にのって",
     "kana": "しろいくもにのって",
     "category": "カップリング・アルバム",
-    "release": "1st Single c/w",
+    "release": "1st ぐるぐるカーテン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -180,7 +180,7 @@ const songs = [
     "title": "おいでシャンプー",
     "kana": "おいでしゃんぷー",
     "category": "表題曲",
-    "release": "2nd Single",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -219,7 +219,7 @@ const songs = [
     "title": "心の薬",
     "kana": "こころのくすり",
     "category": "カップリング・アルバム",
-    "release": "2nd Single c/w",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -258,7 +258,7 @@ const songs = [
     "title": "偶然を言い訳にして",
     "kana": "ぐうぜんをいいわけにして",
     "category": "ユニット・ソロ",
-    "release": "2nd Single c/w",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -281,7 +281,7 @@ const songs = [
     "title": "水玉模様",
     "kana": "みずたまもよう",
     "category": "ユニット・ソロ",
-    "release": "2nd Single c/w",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -301,7 +301,7 @@ const songs = [
     "title": "狼に口笛を",
     "kana": "おおかみにくちぶえを",
     "category": "アンダー",
-    "release": "2nd Single c/w",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -343,7 +343,7 @@ const songs = [
     "title": "ハウス!",
     "kana": "はうす",
     "category": "カップリング・アルバム",
-    "release": "2nd Single c/w",
+    "release": "2nd おいでシャンプー",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -364,7 +364,7 @@ const songs = [
     "title": "走れ!Bicycle",
     "kana": "はしれまいばいしくる",
     "category": "表題曲",
-    "release": "3rd Single",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -403,7 +403,7 @@ const songs = [
     "title": "せっかちなかたつむり",
     "kana": "せっかちなかたつむり",
     "category": "ユニット・ソロ",
-    "release": "3rd Single c/w",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -429,7 +429,7 @@ const songs = [
     "title": "涙がまだ悲しみだった頃",
     "kana": "なみだがまだかなしみだったころ",
     "category": "アンダー",
-    "release": "3rd Single c/w",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -471,7 +471,7 @@ const songs = [
     "title": "人はなぜ走るのか?",
     "kana": "ひとはなぜはしるのか",
     "category": "カップリング・アルバム",
-    "release": "3rd Single c/w",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -493,7 +493,7 @@ const songs = [
     "title": "音が出ないギター",
     "kana": "おとがでないぎたー",
     "category": "カップリング・アルバム",
-    "release": "3rd Single c/w",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -515,7 +515,7 @@ const songs = [
     "title": "海流の島よ",
     "kana": "かいりゅうのしまよ",
     "category": "ユニット・ソロ",
-    "release": "3rd Single c/w",
+    "release": "3rd 走れBicycle",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -541,7 +541,7 @@ const songs = [
     "title": "制服のマネキン",
     "kana": "せいふくのまねきん",
     "category": "表題曲",
-    "release": "4th Single",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -580,7 +580,7 @@ const songs = [
     "title": "指望遠鏡",
     "kana": "ゆびぼうえんきょう",
     "category": "カップリング・アルバム",
-    "release": "4th Single c/w",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -600,7 +600,7 @@ const songs = [
     "title": "やさしさなら間に合ってる",
     "kana": "やさしさならまにあってる",
     "category": "ユニット・ソロ",
-    "release": "4th Single c/w",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -628,17 +628,13 @@ const songs = [
     "title": "ここじゃないどこか",
     "kana": "ここじゃないどこか",
     "category": "ユニット・ソロ",
-    "release": "4th Single c/w",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
     ],
     "gundan": "",
-    "center": [
-      "生田絵梨花",
-      "生駒里奈",
-      "星野みなみ"
-    ],
+    "center": [],
     "formation": [
       [
         "生田絵梨花",
@@ -652,7 +648,7 @@ const songs = [
     "title": "春のメロディー",
     "kana": "はるのめろでぃー",
     "category": "アンダー",
-    "release": "4th Single c/w",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -693,7 +689,7 @@ const songs = [
     "title": "渋谷ブルース",
     "kana": "しぶやぶるーす",
     "category": "ユニット・ソロ",
-    "release": "4th Single c/w",
+    "release": "4th 制服のマネキン",
     "year": "2012年",
     "generations": [
       "1期生"
@@ -717,7 +713,7 @@ const songs = [
     "title": "君の名は希望",
     "kana": "きみのなはきぼう",
     "category": "表題曲",
-    "release": "5th Single",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -756,7 +752,7 @@ const songs = [
     "title": "シャキイズム",
     "kana": "しゃきいずむ",
     "category": "カップリング・アルバム",
-    "release": "5th Single c/w",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -778,7 +774,7 @@ const songs = [
     "title": "ロマンティックいか焼き",
     "kana": "ろまんてぃっくいかやき",
     "category": "カップリング・アルバム",
-    "release": "5th Single c/w",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -799,7 +795,7 @@ const songs = [
     "title": "13日の金曜日",
     "kana": "じゅうさんにちのきんようび",
     "category": "アンダー",
-    "release": "5th Single c/w",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -839,7 +835,7 @@ const songs = [
     "title": "でこぴん",
     "kana": "でこぴん",
     "category": "ユニット・ソロ",
-    "release": "5th Single c/w",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -863,7 +859,7 @@ const songs = [
     "title": "サイコキネシスの可能性",
     "kana": "さいこきねしすのかのうせい",
     "category": "ユニット・ソロ",
-    "release": "5th Single c/w",
+    "release": "5th 君の名は希望",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -891,7 +887,7 @@ const songs = [
     "title": "ガールズルール",
     "kana": "がーるずるーる",
     "category": "表題曲",
-    "release": "6th Single",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -930,7 +926,7 @@ const songs = [
     "title": "世界で一番 孤独なLover",
     "kana": "せかいでいちばんこどくな らばー",
     "category": "カップリング・アルバム",
-    "release": "6th Single c/w",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -969,7 +965,7 @@ const songs = [
     "title": "コウモリよ",
     "kana": "こうもりよ",
     "category": "ユニット・ソロ",
-    "release": "6th Single c/w",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -990,7 +986,7 @@ const songs = [
     "title": "扇風機",
     "kana": "せんぷうき",
     "category": "アンダー",
-    "release": "6th Single c/w",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1031,7 +1027,7 @@ const songs = [
     "title": "他の星から",
     "kana": "ほかのほしから",
     "category": "ユニット・ソロ",
-    "release": "6th Single c/w",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1055,7 +1051,7 @@ const songs = [
     "title": "人間という楽器",
     "kana": "にんげんというがっき",
     "category": "カップリング・アルバム",
-    "release": "6th Single c/w",
+    "release": "6th ガールズルール",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1074,7 +1070,7 @@ const songs = [
     "title": "バレッタ",
     "kana": "ばれった",
     "category": "表題曲",
-    "release": "7th Single",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生",
@@ -1115,7 +1111,7 @@ const songs = [
     "title": "月の大きさ",
     "kana": "つきのおおきさ",
     "category": "カップリング・アルバム",
-    "release": "7th Single c/w",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生",
@@ -1137,7 +1133,7 @@ const songs = [
     "title": "私のために 誰かのために",
     "kana": "わたしのためにだれかのために",
     "category": "ユニット・ソロ",
-    "release": "7th Single c/w",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1161,7 +1157,7 @@ const songs = [
     "title": "そんなバカな…",
     "kana": "そんなばかな",
     "category": "カップリング・アルバム",
-    "release": "7th Single c/w",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生",
@@ -1184,7 +1180,7 @@ const songs = [
     "title": "初恋の人を今でも",
     "kana": "はつこいのひとをいまでも",
     "category": "アンダー",
-    "release": "7th Single c/w",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1221,7 +1217,7 @@ const songs = [
     "title": "やさしさとは",
     "kana": "やさしさとは",
     "category": "ユニット・ソロ",
-    "release": "7th Single c/w",
+    "release": "7th バレッタ",
     "year": "2013年",
     "generations": [
       "1期生"
@@ -1247,7 +1243,7 @@ const songs = [
     "title": "気づいたら片想い",
     "kana": "きづいたらかたおもい",
     "category": "表題曲",
-    "release": "8th Single",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1287,7 +1283,7 @@ const songs = [
     "title": "ロマンスのスタート",
     "kana": "ろまんすのすたーと",
     "category": "カップリング・アルバム",
-    "release": "8th Single c/w",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1309,7 +1305,7 @@ const songs = [
     "title": "吐息のメソッド",
     "kana": "といきのめそっど",
     "category": "カップリング・アルバム",
-    "release": "8th Single c/w",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1331,7 +1327,7 @@ const songs = [
     "title": "孤独兄弟",
     "kana": "こどくきょうだい",
     "category": "ユニット・ソロ",
-    "release": "8th Single c/w",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生"
@@ -1350,7 +1346,7 @@ const songs = [
     "title": "生まれたままで",
     "kana": "うまれたままで",
     "category": "アンダー",
-    "release": "8th Single c/w",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生"
@@ -1390,7 +1386,7 @@ const songs = [
     "title": "ダンケシェーン",
     "kana": "だんけしぇーん",
     "category": "ユニット・ソロ",
-    "release": "8th Single c/w",
+    "release": "8th 気づいたら片想い",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1418,7 +1414,7 @@ const songs = [
     "title": "夏のFree&Easy",
     "kana": "なつのふりーあんどいーじー",
     "category": "表題曲",
-    "release": "9th Single",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1459,7 +1455,7 @@ const songs = [
     "title": "何もできずにそばにいる",
     "kana": "なにもできずにそばにいる",
     "category": "カップリング・アルバム",
-    "release": "9th Single c/w",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1481,7 +1477,7 @@ const songs = [
     "title": "その先の出口",
     "kana": "そのさきのでぐち",
     "category": "ユニット・ソロ",
-    "release": "9th Single c/w",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1510,7 +1506,7 @@ const songs = [
     "title": "無口なライオン",
     "kana": "むくちならいおん",
     "category": "ユニット・ソロ",
-    "release": "9th Single c/w",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1538,7 +1534,7 @@ const songs = [
     "title": "ここにいる理由",
     "kana": "ここにいるりゆう",
     "category": "アンダー",
-    "release": "9th Single c/w",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1578,7 +1574,7 @@ const songs = [
     "title": "僕が行かなきゃ誰が行くんだ?",
     "kana": "ぼくがいかなきゃだれがいくんだ",
     "category": "ユニット・ソロ",
-    "release": "9th Single c/w",
+    "release": "9th 夏のFree&Easy",
     "year": "2014年",
     "generations": [
       "1期生"
@@ -1604,7 +1600,7 @@ const songs = [
     "title": "何度目の青空か?",
     "kana": "なんどめのあおぞらか",
     "category": "表題曲",
-    "release": "10th Single",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1644,7 +1640,7 @@ const songs = [
     "title": "遠回りの愛情",
     "kana": "とおまわりのあいじょう",
     "category": "ユニット・ソロ",
-    "release": "10th Single c/w",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生"
@@ -1672,7 +1668,7 @@ const songs = [
     "title": "転がった鐘を鳴らせ!",
     "kana": "ころがったかねをならせ",
     "category": "カップリング・アルバム",
-    "release": "10th Single c/w",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1694,7 +1690,7 @@ const songs = [
     "title": "私、起きる。",
     "kana": "わたしおきる",
     "category": "ユニット・ソロ",
-    "release": "10th Single c/w",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1724,7 +1720,7 @@ const songs = [
     "title": "あの日 僕は咄嗟に嘘をついた",
     "kana": "あのひぼくはとっさにうそをついた",
     "category": "アンダー",
-    "release": "10th Single c/w",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生",
@@ -1765,7 +1761,7 @@ const songs = [
     "title": "Tender days",
     "kana": "てんだーでいず",
     "category": "ユニット・ソロ",
-    "release": "10th Single c/w",
+    "release": "10th 何度目の青空か？",
     "year": "2014年",
     "generations": [
       "1期生"
@@ -1794,7 +1790,7 @@ const songs = [
     "kana": "いのちはうつくしい",
     "year": "2015年",
     "category": "表題曲",
-    "release": "11th Single",
+    "release": "11th 命は美しい",
     "generations": [
       "1期生",
       "2期生"
@@ -1835,7 +1831,7 @@ const songs = [
     "kana": "きみはぼくとあわないほうがよかったのかな",
     "year": "2015年",
     "category": "アンダー",
-    "release": "11th Single c/w",
+    "release": "11th 命は美しい",
     "generations": [
       "1期生",
       "2期生"
@@ -1872,7 +1868,7 @@ const songs = [
     "kana": "たちなおりちゅう",
     "year": "2015年",
     "category": "ユニット・ソロ",
-    "release": "11th Single c/w",
+    "release": "11th 命は美しい",
     "generations": [
       "1期生"
     ],
@@ -1897,7 +1893,7 @@ const songs = [
     "kana": "あらかじめかたられるろまんす",
     "year": "2015年",
     "category": "ユニット・ソロ",
-    "release": "11th Single c/w",
+    "release": "11th 命は美しい",
     "generations": [
       "1期生",
       "2期生"
@@ -1925,7 +1921,7 @@ const songs = [
     "kana": "ぼーだー",
     "year": "2015年",
     "category": "ユニット・ソロ",
-    "release": "11th Single c/w",
+    "release": "11th 命は美しい",
     "generations": [
       "2期生"
     ],
@@ -1948,7 +1944,7 @@ const songs = [
     title: "ごめんね ずっと…",
     kana: "ごめんねずっと",
     category: "ユニット・ソロ",
-    release: "11th Single Type-B c/w",
+    release: "11th 命は美しい",
     year: "2015年",
     generations: ["1期生"],
     gundan: "",
@@ -1963,7 +1959,7 @@ const songs = [
     "kana": "たいようのっく",
     "year": "2015年",
     "category": "表題曲",
-    "release": "12th Single",
+    "release": "12th 太陽ノック",
     "generations": [
       "1期生",
       "2期生"
@@ -2004,7 +2000,7 @@ const songs = [
     "kana": "わかれぎわもっとすきになる",
     "year": "2015年",
     "category": "アンダー",
-    "release": "12th Single c/w",
+    "release": "12th 太陽ノック",
     "generations": [
       "1期生",
       "2期生"
@@ -2045,7 +2041,7 @@ const songs = [
     "kana": "はねのきおく",
     "year": "2015年",
     "category": "カップリング・アルバム",
-    "release": "12th Single c/w",
+    "release": "12th 太陽ノック",
     "generations": [
       "1期生",
       "2期生"
@@ -2086,7 +2082,7 @@ const songs = [
     "kana": "むひょうじょう",
     "year": "2015年",
     "category": "ユニット・ソロ",
-    "release": "12th Single c/w",
+    "release": "12th 太陽ノック",
     "generations": [
       "1期生"
     ],
@@ -2107,7 +2103,7 @@ const songs = [
     title: "魚たちのLOVE SONG",
     kana: "さかなたちのらぶそんぐ",
     category: "ユニット・ソロ",
-    release: "12th Single Type-A c/w",
+    release: "12th 太陽ノック",
     year: "2015年",
     generations: ["1期生"],
     gundan: "",
@@ -2121,7 +2117,7 @@ const songs = [
     title: "もう少しの夢",
     kana: "もうすこしのゆめ",
     category: "ユニット・ソロ",
-    release: "12th Single 通常盤 c/w",
+    release: "12th 太陽ノック",
     year: "2015年",
     generations: ["1期生"],
     gundan: "",
@@ -2135,7 +2131,7 @@ const songs = [
     title: "制服を脱いでサヨナラを…",
     kana: "せいふくをぬいでさよならを",
     category: "ユニット・ソロ",
-    release: "12th Single Type-C c/w",
+    release: "12th 太陽ノック",
     year: "2015年",
     generations: ["1期生"],
     gundan: "",
@@ -2150,7 +2146,7 @@ const songs = [
     "kana": "いまはなしたいだれかがいる",
     "year": "2015年",
     "category": "表題曲",
-    "release": "13th Single",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生",
       "2期生"
@@ -2190,7 +2186,7 @@ const songs = [
     "kana": "しっとのけんり",
     "year": "2015年",
     "category": "アンダー",
-    "release": "13th Single c/w",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生",
       "2期生"
@@ -2235,7 +2231,7 @@ const songs = [
     "kana": "ぽぴぱっぱぱー",
     "year": "2015年",
     "category": "カップリング・アルバム",
-    "release": "13th Single c/w",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生",
       "2期生"
@@ -2274,8 +2270,8 @@ const songs = [
     "title": "大人への近道",
     "kana": "おとなへのちかみち",
     "year": "2015年",
-    "category": "軍団",
-    "release": "13th Single c/w",
+    "category": "ユニット・ソロ",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生",
       "2期生"
@@ -2300,7 +2296,7 @@ const songs = [
     "kana": "かなしみのわすれかた",
     "year": "2015年",
     "category": "カップリング・アルバム",
-    "release": "13th Single c/w",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生",
       "2期生"
@@ -2342,7 +2338,7 @@ const songs = [
     "kana": "すきま",
     "year": "2015年",
     "category": "ユニット・ソロ",
-    "release": "13th Single c/w",
+    "release": "13th 今、話したい誰かがいる",
     "generations": [
       "1期生"
     ],
@@ -2367,7 +2363,7 @@ const songs = [
     "kana": "はるじおんがさくころ",
     "year": "2016年",
     "category": "表題曲",
-    "release": "14th Single",
+    "release": "14th ハルジオンが咲く頃",
     "generations": [
       "1期生",
       "2期生"
@@ -2407,7 +2403,7 @@ const songs = [
     "kana": "ふとうごう",
     "year": "2016年",
     "category": "アンダー",
-    "release": "14th Single c/w",
+    "release": "14th ハルジオンが咲く頃",
     "generations": [
       "1期生",
       "2期生"
@@ -2449,7 +2445,7 @@ const songs = [
     "kana": "はるかなるぶーたん",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "14th Single c/w",
+    "release": "14th ハルジオンが咲く頃",
     "generations": [
       "1期生",
       "2期生"
@@ -2474,7 +2470,7 @@ const songs = [
     "kana": "きゅうしゃめん",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "14th Single c/w",
+    "release": "14th ハルジオンが咲く頃",
     "generations": [
       "1期生"
     ],
@@ -2493,7 +2489,7 @@ const songs = [
     "kana": "つりぼり",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "14th Single c/w",
+    "release": "14th ハルジオンが咲く頃",
     "generations": [
       "1期生"
     ],
@@ -2511,7 +2507,7 @@ const songs = [
     title: "強がる蕾",
     kana: "つよがるつぼみ",
     category: "ユニット・ソロ",
-    release: "14th Single Type-A c/w",
+    release: "14th ハルジオンが咲く頃",
     year: "2016年",
     generations: ["1期生"],
     gundan: "",
@@ -2525,7 +2521,7 @@ const songs = [
     title: "憂鬱と風船ガム",
     kana: "ゆううつとふうせんがむ",
     category: "ユニット・ソロ",
-    release: "14th Single 通常盤 c/w",
+    release: "14th ハルジオンが咲く頃",
     year: "2016年",
     generations: ["1期生"],
     gundan: "",
@@ -2699,7 +2695,7 @@ const songs = [
     "kana": "はだしでさまー",
     "year": "2016年",
     "category": "表題曲",
-    "release": "15th Single",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生",
       "2期生"
@@ -2738,7 +2734,7 @@ const songs = [
     "kana": "しーくれっとぐらふぃてぃー",
     "year": "2016年",
     "category": "アンダー",
-    "release": "15th Single c/w",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生",
       "2期生"
@@ -2780,7 +2776,7 @@ const songs = [
     "kana": "ぼくだけのひかり",
     "year": "2016年",
     "category": "カップリング・アルバム",
-    "release": "15th Single c/w",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生",
       "2期生"
@@ -2819,7 +2815,7 @@ const songs = [
     "kana": "おふしょあがーる",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "15th Single c/w",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生"
     ],
@@ -2838,7 +2834,7 @@ const songs = [
     "kana": "はくまいさま",
     "year": "2016年",
     "category": "軍団",
-    "release": "15th Single c/w",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生",
       "2期生"
@@ -2862,7 +2858,7 @@ const songs = [
     "kana": "いくあてのないぼくたち",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "15th Single c/w",
+    "release": "15th 裸足でSummer",
     "generations": [
       "1期生"
     ],
@@ -2883,7 +2879,7 @@ const songs = [
     "kana": "さよならのいみ",
     "year": "2016年",
     "category": "表題曲",
-    "release": "16th Single",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -2925,7 +2921,7 @@ const songs = [
     "kana": "ぶらんこ",
     "year": "2016年",
     "category": "アンダー",
-    "release": "16th Single c/w",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -2964,7 +2960,7 @@ const songs = [
     "kana": "こどくなあおぞら",
     "year": "2016年",
     "category": "カップリング・アルバム",
-    "release": "16th Single c/w",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -3006,7 +3002,7 @@ const songs = [
     "kana": "あのきょうしつ",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "16th Single c/w",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -3028,7 +3024,7 @@ const songs = [
     "kana": "にどめのきすから",
     "year": "2016年",
     "category": "軍団",
-    "release": "16th Single c/w",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -3051,8 +3047,8 @@ const songs = [
     "title": "君に贈る花がない",
     "kana": "きみにおくるはながない",
     "year": "2016年",
-    "category": "軍団",
-    "release": "16th Single c/w",
+    "category": "ユニット・ソロ",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生",
       "2期生"
@@ -3077,7 +3073,7 @@ const songs = [
     "kana": "ないものねだり",
     "year": "2016年",
     "category": "ユニット・ソロ",
-    "release": "16th Single c/w",
+    "release": "16th サヨナラの意味",
     "generations": [
       "1期生"
     ],
@@ -3096,7 +3092,7 @@ const songs = [
     "kana": "いんふるえんさー",
     "year": "2017年",
     "category": "表題曲",
-    "release": "17th Single",
+    "release": "17th インフルエンサー",
     "generations": [
       "1期生",
       "2期生"
@@ -3141,7 +3137,7 @@ const songs = [
     "kana": "ふうせんはいきている",
     "year": "2017年",
     "category": "アンダー",
-    "release": "17th Single c/w",
+    "release": "17th インフルエンサー",
     "generations": [
       "1期生",
       "2期生"
@@ -3176,7 +3172,7 @@ const songs = [
     "kana": "さんばんめのかぜ",
     "year": "2017年",
     "category": "期別曲",
-    "release": "17th Single c/w",
+    "release": "17th インフルエンサー",
     "generations": [
       "3期生"
     ],
@@ -3210,7 +3206,7 @@ const songs = [
     "kana": "いがいぶれいく",
     "year": "2017年",
     "category": "ユニット・ソロ",
-    "release": "17th Single c/w",
+    "release": "17th インフルエンサー",
     "generations": [
       "1期生"
     ],
@@ -3230,7 +3226,7 @@ const songs = [
     "kana": "あなざーごーすと",
     "year": "2017年",
     "category": "ユニット・ソロ",
-    "release": "17th Single c/w",
+    "release": "17th インフルエンサー",
     "generations": [
       "1期生"
     ],
@@ -3248,7 +3244,7 @@ const songs = [
     title: "人生を考えたくなる",
     kana: "じんせいをかんがえたくなる",
     category: "ユニット・ソロ",
-    release: "17th Single Type-D c/w",
+    release: "17th インフルエンサー",
     year: "2017年",
     generations: ["1期生"],
     gundan: "女子校カルテット",
@@ -3262,7 +3258,7 @@ const songs = [
     title: "当たり障りのない話",
     kana: "あたりさわりのないはなし",
     category: "ユニット・ソロ",
-    release: "17th Single 通常盤 c/w",
+    release: "17th インフルエンサー",
     year: "2017年",
     generations: ["1期生", "2期生"],
     gundan: "",
@@ -3528,54 +3524,11 @@ const songs = [
     "total": 2
   },
   {
-    "title": "逃げ水",
-    "kana": "にげみず",
-    "year": "2017年",
-    "category": "表題曲",
-    "release": "",
-    "generations": [
-      "1期生",
-      "2期生",
-      "3期生"
-    ],
-    "center": [
-      "大園桃子",
-      "与田祐希"
-    ],
-    "formation": [
-      [
-        "齋藤飛鳥",
-        "白石麻衣",
-        "大園桃子",
-        "与田祐希",
-        "西野七瀬",
-        "堀未央奈"
-      ],
-      [
-        "星野みなみ",
-        "松村沙友理",
-        "生田絵梨花",
-        "秋元真夏",
-        "衛藤美彩",
-        "高山一実"
-      ],
-      [
-        "伊藤万理華",
-        "新内眞衣",
-        "生駒里奈",
-        "桜井玲香",
-        "若月佑美",
-        "井上小百合"
-      ]
-    ],
-    "total": 18
-  },
-  {
     "title": "アンダー",
     "kana": "あんだー",
     "year": "2017年",
     "category": "アンダー",
-    "release": "18th Single c/w",
+    "release": "18th 逃げ水",
     "generations": [
       "1期生",
       "2期生"
@@ -3617,7 +3570,7 @@ const songs = [
     "kana": "おんなはひとりじゃねむれない",
     "year": "2017年",
     "category": "カップリング・アルバム",
-    "release": "18th Single c/w",
+    "release": "18th 逃げ水",
     "generations": [
       "1期生",
       "2期生",
@@ -3660,7 +3613,7 @@ const songs = [
     "kana": "ひとなつのながさより",
     "year": "2017年",
     "category": "カップリング・アルバム",
-    "release": "18th Single c/w",
+    "release": "18th 逃げ水",
     "generations": [
       "1期生",
       "2期生",
@@ -3703,7 +3656,7 @@ const songs = [
     "kana": "みらいのこたえ",
     "year": "2017年",
     "category": "期別曲",
-    "release": "18th Single c/w",
+    "release": "18th 逃げ水",
     "generations": [
       "3期生"
     ],
@@ -3733,12 +3686,29 @@ const songs = [
     ],
     "total": 12
   },
+// 18thシングル 表題曲
+  {
+    title: "逃げ水",
+    kana: "にげみず",
+    category: "表題曲",
+    release: "18th 逃げ水",
+    year: "2017年",
+    generations: ["1期生", "2期生", "3期生"],
+    gundan: "",
+    center: ["大園桃子", "与田祐希"],
+    formation: [
+      ["齋藤飛鳥", "白石麻衣", "大園桃子", "与田祐希", "西野七瀬", "堀未央奈"],
+      ["星野みなみ", "松村沙友理", "生田絵梨花", "秋元真夏", "衛藤美彩", "高山一実"],
+      ["伊藤万理華", "新内眞衣", "生駒里奈", "桜井玲香", "若月佑美", "井上小百合"]
+    ],
+    total: 18
+  },
   {
     "title": "ライブ神",
     "kana": "らいぶしん",
     "year": "2017年",
     "category": "期別曲",
-    "release": "18th Single c/w",
+    "release": "18th 逃げ水",
     "generations": [
       "2期生"
     ],
@@ -3770,7 +3740,7 @@ const songs = [
     title: "泣いたっていいじゃないか?",
     kana: "ないたっていいじゃないか",
     category: "選抜曲",
-    release: "18th Single 通常盤 c/w",
+    release: "18th 逃げ水 通常盤",
     year: "2017年",
     generations: ["1期生", "2期生", "3期生"],
     gundan: "",
@@ -3787,7 +3757,7 @@ const songs = [
     "kana": "いつかできるからきょうできる",
     "year": "2017年",
     "category": "表題曲",
-    "release": "19th Single",
+    "release": "19th いつかできるから今日できる",
     "generations": [
       "1期生",
       "2期生"
@@ -3830,7 +3800,7 @@ const songs = [
     "kana": "まいるーる",
     "year": "2017年",
     "category": "アンダー",
-    "release": "19th Single c/w",
+    "release": "19th いつかできるから今日できる",
     "generations": [
       "1期生",
       "2期生"
@@ -3867,7 +3837,7 @@ const songs = [
     "kana": "ぼくのしょうどう",
     "year": "2017年",
     "category": "期別曲",
-    "release": "19th Single c/w",
+    "release": "19th いつかできるから今日できる",
     "generations": [
       "3期生"
     ],
@@ -3901,7 +3871,7 @@ const songs = [
     "kana": "しつれんおそうじにん",
     "year": "2017年",
     "category": "軍団",
-    "release": "19th Single c/w",
+    "release": "19th いつかできるから今日できる",
     "generations": [
       "1期生",
       "3期生"
@@ -3924,7 +3894,7 @@ const songs = [
     title: "まあいいか?",
     kana: "まあいいか",
     category: "ユニット・ソロ",
-    release: "19th Single Type-A c/w",
+    release: "19th いつかできるから今日できる",
     year: "2017年",
     generations: ["1期生"],
     gundan: "",
@@ -3938,7 +3908,7 @@ const songs = [
     title: "不眠症",
     kana: "ふみんしょう",
     category: "ユニット・ソロ",
-    release: "19th Single 全タイプ c/w",
+    release: "19th いつかできるから今日できる",
     year: "2017年",
     generations: ["1期生", "2期生", "3期生"],
     gundan: "",
@@ -3952,7 +3922,7 @@ const songs = [
     title: "新しい花粉 〜ミュージカル「見知らぬ世界」より〜",
     kana: "あたらしいかふん",
     category: "ユニット・ソロ",
-    release: "19th Single 通常盤 c/w",
+    release: "19th いつかできるから今日できる",
     year: "2017年",
     generations: ["1期生", "3期生"],
     gundan: "",
@@ -4136,7 +4106,7 @@ const songs = [
     "kana": "しんくろにしてぃ",
     "year": "2018年",
     "category": "表題曲",
-    "release": "20th Single",
+    "release": "20th シンクロニシティ",
     "generations": [
       "1期生",
       "2期生",
@@ -4181,7 +4151,7 @@ const songs = [
     "kana": "あたらしいせかい",
     "year": "2018年",
     "category": "アンダー",
-    "release": "20th Single c/w",
+    "release": "20th シンクロニシティ",
     "generations": [
       "1期生",
       "2期生"
@@ -4225,7 +4195,7 @@ const songs = [
     "kana": "あげいんすと",
     "year": "2018年",
     "category": "期別曲",
-    "release": "20th Single c/w",
+    "release": "20th シンクロニシティ",
     "generations": [
       "1期生"
     ],
@@ -4265,7 +4235,7 @@ const songs = [
     "kana": "ときときめきめき",
     "year": "2018年",
     "category": "期別曲",
-    "release": "20th Single c/w",
+    "release": "20th シンクロニシティ",
     "generations": [
       "3期生"
     ],
@@ -4299,7 +4269,7 @@ const songs = [
     "kana": "すかうとまん",
     "year": "2018年",
     "category": "期別曲",
-    "release": "20th Single c/w",
+    "release": "20th シンクロニシティ",
     "generations": [
       "2期生"
     ],
@@ -4331,7 +4301,7 @@ const songs = [
     "kana": "くもになればいい",
     "year": "2018年",
     "category": "ユニット・ソロ",
-    "release": "20th Single c/w",
+    "release": "20th シンクロニシティ",
     "generations": [
       "1期生"
     ],
@@ -4354,7 +4324,7 @@ const songs = [
     title: "言霊砲",
     kana: "ことだまほう",
     category: "ユニット・ソロ",
-    release: "20th Single 通常盤 c/w",
+    release: "20th シンクロニシティ",
     year: "2018年",
     generations: ["3期生"],
     gundan: "いもうと坂",
@@ -4369,7 +4339,7 @@ const songs = [
     "kana": "じこちゅーでいこう",
     "year": "2018年",
     "category": "表題曲",
-    "release": "21st Single",
+    "release": "21st ジコチューで行こう!",
     "generations": [
       "1期生",
       "2期生",
@@ -4414,7 +4384,7 @@ const songs = [
     "kana": "さんかくのあきち",
     "year": "2018年",
     "category": "アンダー",
-    "release": "21st Single c/w",
+    "release": "21st ジコチューで行こう!",
     "generations": [
       "1期生",
       "2期生",
@@ -4456,7 +4426,7 @@ const songs = [
     "kana": "そらとびら",
     "year": "2018年",
     "category": "カップリング・アルバム",
-    "release": "21st Single c/w",
+    "release": "21st ジコチューで行こう!",
     "generations": [
       "1期生",
       "2期生",
@@ -4497,7 +4467,7 @@ const songs = [
     "kana": "こころのものろーぐ",
     "year": "2018年",
     "category": "ユニット・ソロ",
-    "release": "21st Single c/w",
+    "release": "21st ジコチューで行こう!",
     "generations": [
       "1期生"
     ],
@@ -4515,7 +4485,7 @@ const songs = [
     "kana": "ちきゅうがまるいなら",
     "year": "2018年",
     "category": "ユニット・ソロ",
-    "release": "21st Single c/w",
+    "release": "21st ジコチューで行こう!",
     "generations": [
       "1期生",
       "3期生"
@@ -4535,7 +4505,7 @@ const songs = [
     title: "あんなに好きだったのに…",
     kana: "あんなにすきだったのに",
     category: "選抜曲",
-    release: "21st Single 通常盤 c/w",
+    release: "21st ジコチューで行こう!",
     year: "2018年",
     generations: ["1期生", "2期生", "3期生"],
     gundan: "",
@@ -4552,7 +4522,7 @@ const songs = [
     "kana": "かえりみちはとおまわりしたくなる",
     "year": "2018年",
     "category": "表題曲",
-    "release": "22nd Single",
+    "release": "22nd 帰り道は遠回りしたくなる",
     "generations": [
       "1期生",
       "2期生",
@@ -4597,7 +4567,7 @@ const songs = [
     "kana": "にちじょう",
     "year": "2018年",
     "category": "アンダー",
-    "release": "22nd Single c/w",
+    "release": "22nd 帰り道は遠回りしたくなる",
     "generations": [
       "1期生",
       "2期生",
@@ -4639,7 +4609,7 @@ const songs = [
     title: "キャラバンは眠らない",
     kana: "きゃらばんはねむらない",
     category: "ユニット・ソロ",
-    release: "22nd Single 全タイプ c/w",
+    release: "22nd 帰り道は遠回りしたくなる",
     year: "2018年",
     generations: ["1期生", "2期生", "3期生"],
     gundan: "",
@@ -4655,7 +4625,7 @@ const songs = [
     title: "つづく",
     kana: "つづく",
     category: "ユニット・ソロ",
-    release: "22nd Single Type-A c/w",
+    release: "22nd 帰り道は遠回りしたくなる",
     year: "2018年",
     generations: ["1期生"],
     gundan: "",
@@ -4670,7 +4640,7 @@ const songs = [
     title: "ショパンの嘘つき",
     kana: "しょぱんのうそつき",
     category: "ユニット・ソロ",
-    release: "22nd Single Type-D c/w",
+    release: "22nd 帰り道は遠回りしたくなる",
     year: "2018年",
     generations: ["1期生"],
     gundan: "",
@@ -4680,12 +4650,42 @@ const songs = [
     ],
     total: 3
   },
+// 22ndシングル Type-C カップリング（女子校カルテット）
+  {
+    title: "告白の順番",
+    kana: "こくはくのじゅんばん",
+    category: "ユニット・ソロ",
+    release: "22nd 帰り道は遠回りしたくなる",
+    year: "2018年",
+    generations: ["1期生"],
+    gundan: "女子校カルテット",
+    center: [],
+    formation: [
+      ["秋元真夏", "桜井玲香", "中田花奈", "若月佑美"]
+    ],
+    total: 4
+  },
+  // 22ndシングル 通常盤 カップリング
+  {
+    title: "知りたいこと",
+    kana: "しりたいこと",
+    category: "ユニット・ソロ",
+    release: "22nd 帰り道は遠回りしたくなる",
+    year: "2018年",
+    generations: ["1期生", "3期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["齋藤飛鳥", "星野みなみ", "山下美月", "与田祐希"]
+    ],
+    total: 4
+  },
   {
     "title": "Sing Out!",
     "kana": "しんぐあうと",
     "year": "2019年",
     "category": "表題曲",
-    "release": "23rd Single",
+    "release": "23rd Sing Out!",
     "generations": [
       "1期生",
       "2期生",
@@ -4731,7 +4731,7 @@ const songs = [
     "kana": "よんばんめのひかり",
     "year": "2019年",
     "category": "期別曲",
-    "release": "23rd Single c/w",
+    "release": "23rd Sing Out!",
     "generations": [
       "4期生"
     ],
@@ -4762,7 +4762,7 @@ const songs = [
     "kana": "あむあいらびんぐ",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "23rd Single c/w",
+    "release": "23rd Sing Out!",
     "generations": [
       "1期生",
       "2期生"
@@ -4784,7 +4784,7 @@ const songs = [
     "kana": "よあけまでつよがらなくてもいい",
     "year": "2019年",
     "category": "表題曲",
-    "release": "24th Single",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "1期生",
       "2期生",
@@ -4827,7 +4827,7 @@ const songs = [
     "kana": "としょしつのきみへ",
     "year": "2019年",
     "category": "期別曲",
-    "release": "24th Single c/w",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "4期生"
     ],
@@ -4857,7 +4857,7 @@ const songs = [
     title: "僕の思い込み",
     kana: "ぼくのおもいこみ",
     category: "選抜曲",
-    release: "24th Single 全タイプ c/w",
+    release: "24th 夜明けまで強がらなくてもいい",
     year: "2019年",
     generations: ["1期生", "2期生", "3期生", "4期生"],
     gundan: "",
@@ -4874,7 +4874,7 @@ const songs = [
     "kana": "しあわせのほごしょく",
     "year": "2020年",
     "category": "表題曲",
-    "release": "25th Single",
+    "release": "25th しあわせの保護色",
     "generations": [
       "1期生",
       "2期生",
@@ -4921,7 +4921,7 @@ const songs = [
     "kana": "あいしー",
     "year": "2020年",
     "category": "期別曲",
-    "release": "25th Single c/w",
+    "release": "25th しあわせの保護色",
     "generations": [
       "4期生"
     ],
@@ -4952,7 +4952,7 @@ const songs = [
     "kana": "あなすたーしゃ",
     "year": "2020年",
     "category": "期別曲",
-    "release": "25th Single c/w",
+    "release": "25th しあわせの保護色",
     "generations": [
       "2期生"
     ],
@@ -5048,7 +5048,7 @@ const songs = [
     "kana": "ぼくはぼくをすきになる",
     "year": "2021年",
     "category": "表題曲",
-    "release": "26th Single",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "1期生",
       "2期生",
@@ -5092,7 +5092,7 @@ const songs = [
     "kana": "あうとおぶざぶるー",
     "year": "2021年",
     "category": "期別曲",
-    "release": "26th Single c/w",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "4期生"
     ],
@@ -5130,7 +5130,7 @@ const songs = [
     "kana": "ごめんねふぃんがーずくろすど",
     "year": "2021年",
     "category": "表題曲",
-    "release": "27th Single",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "1期生",
       "2期生",
@@ -5175,7 +5175,7 @@ const songs = [
     "kana": "ねこじたかもみーるてぃー",
     "year": "2021年",
     "category": "期別曲",
-    "release": "27th Single c/w",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "4期生"
     ],
@@ -5213,7 +5213,7 @@ const songs = [
     "kana": "きみにしかられた",
     "year": "2021年",
     "category": "表題曲",
-    "release": "28th Single",
+    "release": "28th 君に叱られた",
     "generations": [
       "1期生",
       "2期生",
@@ -5254,12 +5254,12 @@ const songs = [
     ],
     "total": 21
   },
-// 28thシングル 全員曲
+// 28th 君に叱られたシングル 全員曲
   {
     title: "他人のそら似",
     kana: "たにんのそらに",
     category: "ユニット・ソロ",
-    release: "28th Single 通常盤 c/w",
+    release: "28th 君に叱られた",
     year: "2021年",
     generations: ["1期生", "2期生", "3期生", "4期生"],
     gundan: "",
@@ -5346,7 +5346,7 @@ const songs = [
     "kana": "あくちゅありー",
     "year": "2022年",
     "category": "表題曲",
-    "release": "29th Single",
+    "release": "29th Actually...",
     "generations": [
       "1期生",
       "2期生",
@@ -5390,7 +5390,7 @@ const songs = [
     "kana": "じゃんぴんぐじょーかーふらっしゅ",
     "year": "2022年",
     "category": "期別曲",
-    "release": "30th Single c/w",
+    "release": "30th 好きというのはロックだぜ！",
     "generations": [
       "4期生"
     ],
@@ -5427,7 +5427,7 @@ const songs = [
     "kana": "かっそうろ",
     "year": "2019年",
     "category": "アンダー",
-    "release": "23rd Single",
+    "release": "23rd Sing Out!",
     "generations": [
       "1期生",
       "2期生",
@@ -5460,7 +5460,7 @@ const songs = [
     "kana": "どぅーまいべすとじゃいみはない",
     "year": "2019年",
     "category": "アンダー",
-    "release": "24th Single",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "1期生",
       "2期生",
@@ -5501,7 +5501,7 @@ const songs = [
     "kana": "くちほどにもないきす",
     "year": "2021年",
     "category": "アンダー",
-    "release": "26th Single",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "1期生",
       "2期生",
@@ -5540,7 +5540,7 @@ const songs = [
     "kana": "さびたこんぱす",
     "year": "2021年",
     "category": "アンダー",
-    "release": "27th Single",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "1期生",
       "2期生",
@@ -5578,7 +5578,7 @@ const songs = [
     "kana": "ましんがんれいん",
     "year": "2021年",
     "category": "アンダー",
-    "release": "28th Single",
+    "release": "28th 君に叱られた",
     "generations": [
       "1期生",
       "2期生",
@@ -5622,7 +5622,7 @@ const songs = [
     "kana": "とどかなくたって",
     "year": "2022年",
     "category": "アンダー",
-    "release": "29th Single",
+    "release": "29th Actually...",
     "generations": [
       "1期生",
       "2期生",
@@ -5664,7 +5664,7 @@ const songs = [
     "kana": "すきというのはろっくだぜ",
     "year": "2022年",
     "category": "表題曲",
-    "release": "30th Single",
+    "release": "30th 好きというのはロックだぜ！",
     "generations": [
       "1期生",
       "2期生",
@@ -5709,7 +5709,7 @@ const songs = [
     "kana": "あんだーずらぶ",
     "year": "2022年",
     "category": "アンダー",
-    "release": "30th Single",
+    "release": "30th 好きというのはロックだぜ！",
     "generations": [
       "1期生",
       "3期生",
@@ -5746,7 +5746,7 @@ const songs = [
     "kana": "ここにはないもの",
     "year": "2022年",
     "category": "表題曲",
-    "release": "31st Single",
+    "release": "31st ここにはないもの",
     "generations": [
       "1期生",
       "2期生",
@@ -5790,7 +5790,7 @@ const songs = [
     "kana": "わるいせいぶん",
     "year": "2022年",
     "category": "アンダー",
-    "release": "31st Single",
+    "release": "31st ここにはないもの",
     "generations": [
       "3期生",
       "4期生"
@@ -5824,7 +5824,7 @@ const songs = [
     "kana": "ひとはゆめをにどみる",
     "year": "2023年",
     "category": "表題曲",
-    "release": "32nd Single",
+    "release": "32nd 人は夢を二度見る",
     "generations": [
       "3期生",
       "4期生",
@@ -5870,7 +5870,7 @@ const songs = [
     "kana": "さざなみはもどらない",
     "year": "2023年",
     "category": "アンダー",
-    "release": "32nd Single",
+    "release": "32nd 人は夢を二度見る",
     "generations": [
       "3期生",
       "4期生",
@@ -5913,7 +5913,7 @@ const songs = [
     "kana": "おひとりさまてんごく",
     "year": "2023年",
     "category": "表題曲",
-    "release": "33rd Single",
+    "release": "33rd おひとりさま天国",
     "generations": [
       "3期生",
       "4期生",
@@ -5958,7 +5958,7 @@ const songs = [
     "kana": "ふんでしまった",
     "year": "2023年",
     "category": "アンダー",
-    "release": "33rd Single",
+    "release": "33rd おひとりさま天国",
     "generations": [
       "3期生",
       "4期生",
@@ -5994,7 +5994,7 @@ const songs = [
     "kana": "ものぽりー",
     "year": "2023年",
     "category": "表題曲",
-    "release": "34th Single",
+    "release": "34th Monopoly",
     "generations": [
       "3期生",
       "4期生",
@@ -6040,7 +6040,7 @@ const songs = [
     "kana": "おもいでがとまらなくなる",
     "year": "2023年",
     "category": "アンダー",
-    "release": "34th Single",
+    "release": "34th Monopoly",
     "generations": [
       "3期生",
       "4期生",
@@ -6079,7 +6079,7 @@ const songs = [
     "kana": "ちゃんすはびょうどう",
     "year": "2024年",
     "category": "表題曲",
-    "release": "35th Single",
+    "release": "35th チャンスは平等",
     "generations": [
       "3期生",
       "4期生",
@@ -6124,7 +6124,7 @@ const songs = [
     "kana": "しゃどうがわ",
     "year": "2024年",
     "category": "アンダー",
-    "release": "35th Single",
+    "release": "35th チャンスは平等",
     "generations": [
       "3期生",
       "4期生",
@@ -6163,7 +6163,7 @@ const songs = [
     "kana": "ちーとでい",
     "year": "2024年",
     "category": "表題曲",
-    "release": "36th Single",
+    "release": "36th チートデイ",
     "generations": [
       "3期生",
       "4期生",
@@ -6207,7 +6207,7 @@ const songs = [
     "kana": "おとしもの",
     "year": "2024年",
     "category": "アンダー",
-    "release": "36th Single",
+    "release": "36th チートデイ",
     "generations": [
       "3期生",
       "4期生",
@@ -6245,7 +6245,7 @@ const songs = [
     "kana": "ほどうきょう",
     "year": "2024年",
     "category": "表題曲",
-    "release": "37th Single",
+    "release": "37th 歩道橋",
     "generations": [
       "3期生",
       "4期生",
@@ -6289,7 +6289,7 @@ const songs = [
     "kana": "それまでのゆうよ",
     "year": "2024年",
     "category": "アンダー",
-    "release": "37th Single",
+    "release": "37th 歩道橋",
     "generations": [
       "3期生",
       "4期生",
@@ -6326,7 +6326,7 @@ const songs = [
     "kana": "ねーぶるおれんじ",
     "year": "2025年",
     "category": "表題曲",
-    "release": "38th Single",
+    "release": "38th ネーブルオレンジ",
     "generations": [
       "3期生",
       "4期生",
@@ -6371,7 +6371,7 @@ const songs = [
     "kana": "こうかんしんけいゆうい",
     "year": "2025年",
     "category": "アンダー",
-    "release": "38th Single",
+    "release": "38th ネーブルオレンジ",
     "generations": [
       "3期生",
       "4期生",
@@ -6404,7 +6404,7 @@ const songs = [
     "kana": "せむなんばーず",
     "year": "2025年",
     "category": "表題曲",
-    "release": "39th Single",
+    "release": "39th Same numbers",
     "generations": [
       "3期生",
       "4期生",
@@ -6445,7 +6445,7 @@ const songs = [
     "kana": "ふどうとくななつ",
     "year": "2025年",
     "category": "アンダー",
-    "release": "39th Single",
+    "release": "39th Same numbers",
     "generations": [
       "3期生",
       "4期生",
@@ -6482,7 +6482,7 @@ const songs = [
     "kana": "びりやに",
     "year": "2025年",
     "category": "表題曲",
-    "release": "40th Single",
+    "release": "40th ビリヤニ",
     "generations": [
       "3期生",
       "4期生",
@@ -6525,7 +6525,7 @@ const songs = [
     "kana": "さいごにかいだんをかけあがったのはいつだ",
     "year": "2026年",
     "category": "表題曲",
-    "release": "41st Single",
+    "release": "41st 最後に階段を駆け上がったのはいつだ",
     "generations": [
       "3期生",
       "4期生",
@@ -6566,7 +6566,7 @@ const songs = [
     "kana": "ぜひにおよばず",
     "year": "2026年",
     "category": "表題曲",
-    "release": "42nd Single",
+    "release": "42nd 是非に及ばず",
     "generations": [
       "3期生",
       "4期生",
@@ -6610,7 +6610,7 @@ const songs = [
     "kana": "きみろす",
     "year": "2026年",
     "category": "表題曲",
-    "release": "43rd Single",
+    "release": "43rd 君ロス",
     "generations": [
       "4期生",
       "5期生",
@@ -6653,7 +6653,7 @@ const songs = [
     "kana": "じゅんすいとはなにか",
     "year": "2025年",
     "category": "アンダー",
-    "release": "40th Single",
+    "release": "40th ビリヤニ",
     "generations": [
       "3期生",
       "4期生",
@@ -6747,7 +6747,7 @@ const songs = [
     "kana": "まいにちがぶらんどにゅーでい",
     "year": "2020年",
     "category": "期別曲",
-    "release": "25th Single",
+    "release": "25th しあわせの保護色",
     "generations": [
       "3期生"
     ],
@@ -6781,7 +6781,7 @@ const songs = [
     "kana": "ぼくがてをたたくほうへ",
     "year": "2022年",
     "category": "期別曲",
-    "release": "30th Single",
+    "release": "30th 好きというのはロックだぜ！",
     "generations": [
       "3期生"
     ],
@@ -6800,7 +6800,7 @@ const songs = [
     "kana": "おとなたちにはしじされない",
     "year": "2021年",
     "category": "期別曲",
-    "release": "27th Single",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "3期生"
     ],
@@ -6843,7 +6843,7 @@ const songs = [
     "kana": "きすのしゅりけん",
     "year": "2019年",
     "category": "期別曲",
-    "release": "23rd Single",
+    "release": "23rd Sing Out!",
     "generations": [
       "4期生"
     ],
@@ -6893,7 +6893,7 @@ const songs = [
     "kana": "ぜつぼうのいちびょうまえ",
     "year": "2022年",
     "category": "期別曲",
-    "release": "29th Single c/w",
+    "release": "29th Actually...",
     "generations": [
       "5期生"
     ],
@@ -6924,7 +6924,7 @@ const songs = [
     "kana": "ばんどえいどはがすようなわかれかた",
     "year": "2022年",
     "category": "期別曲",
-    "release": "30th Single c/w",
+    "release": "30th 好きというのはロックだぜ！",
     "generations": [
       "5期生"
     ],
@@ -6955,7 +6955,7 @@ const songs = [
     "kana": "じゅうななふんかん",
     "year": "2022年",
     "category": "期別曲",
-    "release": "31st Single",
+    "release": "31st ここにはないもの",
     "generations": [
       "5期生"
     ],
@@ -6974,7 +6974,7 @@ const songs = [
     "kana": "こころにもないこと",
     "year": "2022年",
     "category": "期別曲",
-    "release": "32nd Single",
+    "release": "32nd 人は夢を二度見る",
     "generations": [
       "5期生"
     ],
@@ -7006,7 +7006,7 @@ const songs = [
     "kana": "かんがえないようにする",
     "year": "2023年",
     "category": "期別曲",
-    "release": "33rd Single",
+    "release": "33rd おひとりさま天国",
     "generations": [
       "5期生"
     ],
@@ -7037,7 +7037,7 @@ const songs = [
     "kana": "いつのひにかあのうたを",
     "year": "2023年",
     "category": "期別曲",
-    "release": "34th Single",
+    "release": "34th Monopoly",
     "generations": [
       "5期生"
     ],
@@ -7069,7 +7069,7 @@ const songs = [
     "kana": "じゃあねがせつない",
     "year": "2024年",
     "category": "期別曲",
-    "release": "35th Single",
+    "release": "35th チャンスは平等",
     "generations": [
       "5期生"
     ],
@@ -7101,7 +7101,7 @@ const songs = [
     "kana": "ねっきょうのはけぐち",
     "year": "2024年",
     "category": "期別曲",
-    "release": "36th Single",
+    "release": "36th チートデイ",
     "generations": [
       "5期生"
     ],
@@ -7133,7 +7133,7 @@ const songs = [
     "kana": "そうたいせいりろんにいぎをとなえる",
     "year": "2024年",
     "category": "期別曲",
-    "release": "37th Single",
+    "release": "37th 歩道橋",
     "generations": [
       "5期生"
     ],
@@ -7185,7 +7185,7 @@ const songs = [
     "kana": "たいむりみっとかたおもい",
     "year": "2025年",
     "category": "期別曲",
-    "release": "38th Single",
+    "release": "38th ネーブルオレンジ",
     "generations": [
       "6期生"
     ],
@@ -7217,7 +7217,7 @@ const songs = [
     "kana": "なぜぼくたちははしるのか",
     "year": "2025年",
     "category": "期別曲",
-    "release": "39th Single",
+    "release": "39th Same numbers",
     "generations": [
       "6期生"
     ],
@@ -7248,7 +7248,7 @@ const songs = [
     "kana": "しえいだんすほーる",
     "year": "2025年",
     "category": "期別曲",
-    "release": "40th Single",
+    "release": "40th ビリヤニ",
     "generations": [
       "6期生"
     ],
@@ -7310,7 +7310,7 @@ const songs = [
     "kana": "さくらばしをおしえてくれた",
     "year": "2026年",
     "category": "期別曲",
-    "release": "41st Single",
+    "release": "41st 最後に階段を駆け上がったのはいつだ",
     "generations": [
       "6期生"
     ],
@@ -7341,7 +7341,7 @@ const songs = [
     "kana": "いのちのいろ",
     "year": "2026年",
     "category": "期別曲",
-    "release": "42nd Single",
+    "release": "42nd 是非に及ばず",
     "generations": [
       "6期生"
     ],
@@ -7374,7 +7374,7 @@ const songs = [
     "kana": "いちどすきになったひと",
     "year": "2026年",
     "category": "期別曲",
-    "release": "43rd Single",
+    "release": "43rd 君ロス",
     "generations": [
       "6期生"
     ],
@@ -7406,7 +7406,7 @@ const songs = [
     "kana": "あいってうらやましい",
     "year": "2026年",
     "category": "アンダー",
-    "release": "41st Single",
+    "release": "41st 最後に階段を駆け上がったのはいつだ",
     "generations": [
       "3期生",
       "4期生",
@@ -7451,7 +7451,7 @@ const songs = [
     "kana": "ふぉるてしも",
     "year": "2026年",
     "category": "アンダー",
-    "release": "42nd Single",
+    "release": "42nd 是非に及ばず",
     "generations": [
       "3期生",
       "4期生",
@@ -7491,7 +7491,7 @@ const songs = [
     "kana": "へんしゅう",
     "year": "2026年",
     "category": "アンダー",
-    "release": "43rd Single",
+    "release": "43rd 君ロス",
     "generations": [
       "3期生",
       "4期生",
@@ -7533,7 +7533,7 @@ const songs = [
     "kana": "のようなそんざい",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "23rd Single c/w",
+    "release": "23rd Sing Out!",
     "generations": [
       "1期生"
     ],
@@ -7552,7 +7552,7 @@ const songs = [
     "kana": "へいこうせん",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "23rd Single c/w",
+    "release": "23rd Sing Out!",
     "generations": [
       "3期生"
     ],
@@ -7576,7 +7576,7 @@ const songs = [
     "kana": "あいまい",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "23rd Single c/w",
+    "release": "23rd Sing Out!",
     "generations": [
       "1期生"
     ],
@@ -7595,7 +7595,7 @@ const songs = [
     "kana": "ぼくのことしってる",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "24th Single c/w",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "1期生",
       "2期生",
@@ -7640,7 +7640,7 @@ const songs = [
     "kana": "ろめんでんしゃのまち",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "24th Single c/w",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "1期生",
       "2期生",
@@ -7662,7 +7662,7 @@ const songs = [
     "kana": "ときどきおもいだしてください",
     "year": "2019年",
     "category": "ユニット・ソロ",
-    "release": "24th Single c/w",
+    "release": "24th 夜明けまで強がらなくてもいい",
     "generations": [
       "1期生"
     ],
@@ -7680,7 +7680,7 @@ const songs = [
     "kana": "じゃあね",
     "year": "2020年",
     "category": "ユニット・ソロ",
-    "release": "25th Single c/w",
+    "release": "25th しあわせの保護色",
     "generations": [
       "1期生"
     ],
@@ -7698,7 +7698,7 @@ const songs = [
     "kana": "ふぁんたすてぃっくさんしょくぱん",
     "year": "2020年",
     "category": "ユニット・ソロ",
-    "release": "25th Single c/w",
+    "release": "25th しあわせの保護色",
     "generations": [
       "1期生",
       "3期生"
@@ -7719,7 +7719,7 @@ const songs = [
     "kana": "さよならすていうぃずみー",
     "year": "2020年",
     "category": "ユニット・ソロ",
-    "release": "25th Single c/w",
+    "release": "25th しあわせの保護色",
     "generations": [
       "1期生",
       "3期生",
@@ -7746,7 +7746,7 @@ const songs = [
     "kana": "あすがあるりゆう",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "26th Single c/w",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "1期生",
       "2期生",
@@ -7790,7 +7790,7 @@ const songs = [
     "kana": "わいるだねすわーるど",
     "year": "2021年",
     "category": "カップリング・アルバム",
-    "release": "26th Single c/w",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "1期生",
       "2期生",
@@ -7833,7 +7833,7 @@ const songs = [
     "kana": "ゆうじょうぴあす",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "26th Single c/w",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "3期生",
       "4期生"
@@ -7853,7 +7853,7 @@ const songs = [
     "kana": "つめたいみずのなか",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "26th Single c/w",
+    "release": "26th 僕は僕を好きになる",
     "generations": [
       "2期生"
     ],
@@ -7871,7 +7871,7 @@ const songs = [
     "kana": "ぜんぶゆめのまま",
     "year": "2021年",
     "category": "カップリング・アルバム",
-    "release": "27th Single c/w",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "1期生",
       "2期生",
@@ -7915,7 +7915,7 @@ const songs = [
     "kana": "さーゆーれでぃ",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "27th Single c/w",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "1期生"
     ],
@@ -7933,7 +7933,7 @@ const songs = [
     "kana": "ざぶんざざぶん",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "27th Single c/w",
+    "release": "27th ごめんねFingers crossed",
     "generations": [
       "3期生",
       "4期生"
@@ -7953,7 +7953,7 @@ const songs = [
     "kana": "やさしいだけなら",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "28th Single c/w",
+    "release": "28th 君に叱られた",
     "generations": [
       "1期生",
       "3期生",
@@ -7975,7 +7975,7 @@ const songs = [
     "kana": "もしもこころがとうめいなら",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "28th Single c/w",
+    "release": "28th 君に叱られた",
     "generations": [
       "3期生",
       "4期生"
@@ -7997,7 +7997,7 @@ const songs = [
     "kana": "どろだらけ",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "28th Single c/w",
+    "release": "28th 君に叱られた",
     "generations": [
       "1期生",
       "3期生",
@@ -8022,7 +8022,7 @@ const songs = [
     "kana": "わたしのいろ",
     "year": "2021年",
     "category": "ユニット・ソロ",
-    "release": "28th Single c/w",
+    "release": "28th 君に叱られた",
     "generations": [
       "1期生"
     ],
@@ -8040,7 +8040,7 @@ const songs = [
     "kana": "わすれないといいな",
     "year": "2022年",
     "category": "ユニット・ソロ",
-    "release": "29th Single c/w",
+    "release": "29th Actually...",
     "generations": [
       "2期生"
     ],
@@ -8058,7 +8058,7 @@ const songs = [
     "kana": "すきになってみた",
     "year": "2022年",
     "category": "カップリング・アルバム",
-    "release": "29th Single c/w",
+    "release": "29th Actually...",
     "generations": [
       "1期生",
       "2期生",
@@ -8081,7 +8081,7 @@ const songs = [
     "kana": "ふかよみ",
     "year": "2022年",
     "category": "カップリング・アルバム",
-    "release": "29th Single c/w",
+    "release": "29th Actually...",
     "generations": [
       "1期生",
       "2期生",
@@ -8125,7 +8125,7 @@ const songs = [
     "kana": "かちあるもの",
     "year": "2022年",
     "category": "ユニット・ソロ",
-    "release": "29th Single c/w",
+    "release": "29th Actually...",
     "generations": [
       "3期生",
       "4期生"
@@ -8153,7 +8153,7 @@ const songs = [
     title: "パッションフルーツの食べ方",
     kana: "ぱっしょんふるーつのたべかた",
     category: "ユニット・ソロ",
-    release: "30th Single Type-D c/w",
+    release: "30th 好きというのはロックだぜ！",
     year: "2022年",
     generations: ["3期生", "4期生"],
     gundan: "",
@@ -8167,7 +8167,7 @@ const songs = [
     title: "夢を見る筋肉",
     kana: "ゆめをみるきんにく",
     category: "ユニット・ソロ",
-    release: "30th Single 通常盤 c/w",
+    release: "30th 好きというのはロックだぜ！",
     year: "2022年",
     generations: ["3期生", "4期生"],
     gundan: "乃木坂軽音部",
@@ -8182,7 +8182,7 @@ const songs = [
     title: "これから",
     kana: "これから",
     category: "ユニット・ソロ",
-    release: "31st Single Type-B c/w",
+    release: "31st ここにはないもの",
     year: "2022年",
     generations: ["1期生"],
     gundan: "",
@@ -8196,7 +8196,7 @@ const songs = [
     title: "銭湯ラプソディー",
     kana: "せんとうらぷそでぃー",
     category: "ユニット・ソロ",
-    release: "31st Single Type-C c/w",
+    release: "31st ここにはないもの",
     year: "2022年",
     generations: ["3期生", "4期生"],
     gundan: "",
@@ -8210,7 +8210,7 @@ const songs = [
     title: "甘いエビデンス",
     kana: "あまいえびでんす",
     category: "ユニット・ソロ",
-    release: "31st Single 通常盤 c/w",
+    release: "31st ここにはないもの",
     year: "2022年",
     generations: ["3期生", "4期生"],
     gundan: "",
@@ -8225,7 +8225,7 @@ const songs = [
     title: "僕たちのサヨナラ",
     kana: "ぼくたちのさよなら",
     category: "ユニット・ソロ",
-    release: "32nd Single Type-A c/w",
+    release: "32nd 人は夢を二度見る",
     year: "2023年",
     generations: ["1期生"],
     gundan: "",
@@ -8239,7 +8239,7 @@ const songs = [
     title: "黄昏はいつも",
     kana: "たそがれはいつも",
     category: "ユニット・ソロ",
-    release: "32nd Single Type-C c/w",
+    release: "32nd 人は夢を二度見る",
     year: "2023年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8253,7 +8253,7 @@ const songs = [
     title: "Never say never",
     kana: "ねばーせいねばー",
     category: "ユニット・ソロ",
-    release: "32nd Single Type-D c/w",
+    release: "32nd 人は夢を二度見る",
     year: "2023年",
     generations: ["3期生", "4期生"],
     gundan: "",
@@ -8267,7 +8267,7 @@ const songs = [
     title: "涙の滑り台",
     kana: "なみだのすべりだい",
     category: "ユニット・ソロ",
-    release: "32nd Single 通常盤 c/w",
+    release: "32nd 人は夢を二度見る",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8282,7 +8282,7 @@ const songs = [
     title: "誰かの肩",
     kana: "だれかのかた",
     category: "カップリング・アルバム",
-    release: "33rd Single Type-B c/w",
+    release: "33rd おひとりさま天国",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8298,7 +8298,7 @@ const songs = [
     title: "マグカップとシンク",
     kana: "まぐかっぷとしんく",
     category: "ユニット・ソロ",
-    release: "33rd Single Type-C c/w",
+    release: "33rd おひとりさま天国",
     year: "2023年",
     generations: ["4期生"],
     gundan: "",
@@ -8312,7 +8312,7 @@ const songs = [
     title: "お別れタコス",
     kana: "おわかれたこす",
     category: "ユニット・ソロ",
-    release: "33rd Single 通常盤 c/w",
+    release: "33rd おひとりさま天国",
     year: "2023年",
     generations: ["3期生", "4期生"],
     gundan: "",
@@ -8322,12 +8322,12 @@ const songs = [
     ],
     total: 4
   },
-// 34thシングル ユニット曲
+// 34th Monopoly Monopolyシングル ユニット曲
   {
     title: "助手席をずっと空けていた",
     kana: "じょしゅせきをずっとあけていた",
     category: "ユニット・ソロ",
-    release: "34th Single Type-B c/w",
+    release: "34th Monopoly",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8341,7 +8341,7 @@ const songs = [
     title: "羊飼いよ",
     kana: "ひつじかいよ",
     category: "ユニット・ソロ",
-    release: "34th Single Type-C c/w",
+    release: "34th Monopoly",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8355,7 +8355,7 @@ const songs = [
     title: "手ごねハンバーグ",
     kana: "てごねはんばーぐ",
     category: "ユニット・ソロ",
-    release: "34th Single Type-D c/w",
+    release: "34th Monopoly",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8369,7 +8369,7 @@ const songs = [
     title: "スタイリッシュ",
     kana: "すたいりっしゅ",
     category: "ユニット・ソロ",
-    release: "34th Single 通常盤 c/w",
+    release: "34th Monopoly",
     year: "2023年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8384,7 +8384,7 @@ const songs = [
     title: "ぶんぶくちゃがま",
     kana: "ぶんぶくちゃがま",
     category: "ユニット・ソロ",
-    release: "35th Single Type-B c/w",
+    release: "35th チャンスは平等",
     year: "2024年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8398,7 +8398,7 @@ const songs = [
     title: "あと7曲",
     kana: "あとななきょく",
     category: "ユニット・ソロ",
-    release: "35th Single Type-C c/w",
+    release: "35th チャンスは平等",
     year: "2024年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8412,7 +8412,7 @@ const songs = [
     title: "サルビアの花を覚えているかい？",
     kana: "さるびあのはなをおぼえているかい",
     category: "ユニット・ソロ",
-    release: "35th Single Type-D c/w",
+    release: "35th チャンスは平等",
     year: "2024年",
     generations: ["5期生"],
     gundan: "",
@@ -8426,7 +8426,7 @@ const songs = [
     title: "夏桜",
     kana: "なつざくら",
     category: "ユニット・ソロ",
-    release: "35th Single 通常盤 c/w",
+    release: "35th チャンスは平等",
     year: "2024年",
     generations: ["3期生"],
     gundan: "",
@@ -8441,7 +8441,7 @@ const songs = [
     title: "あの光",
     kana: "あのひかり",
     category: "ユニット・ソロ",
-    release: "36th Single Type-A c/w",
+    release: "36th チートデイ",
     year: "2024年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8454,11 +8454,11 @@ const songs = [
   {
     title: "懐かない仔猫",
     kana: "なつかないこねこ",
-    category: "ユニット・ソロ",
-    release: "36th Single Type-B c/w",
+    category: "軍団",
+    release: "36th チートデイ",
     year: "2024年",
     generations: ["4期生", "5期生"],
-    gundan: "",
+    gundan: "まゆたん協会",
     center: [],
     formation: [
       ["池田瑛紗", "一ノ瀬美空", "小川彩", "菅原咲月", "田村真佑"]
@@ -8468,11 +8468,11 @@ const songs = [
   {
     title: "君にDitto",
     kana: "きみにでぃっと",
-    category: "ユニット・ソロ",
-    release: "36th Single Type-D c/w",
+    category: "軍団",
+    release: "36th チートデイ",
     year: "2024年",
     generations: ["4期生", "5期生"],
-    gundan: "",
+    gundan: "首ンセス",
     center: [],
     formation: [
       ["五百城茉央", "奥田いろは", "川崎桜", "筒井あやめ", "弓木奈於"]
@@ -8482,11 +8482,11 @@ const songs = [
 {
     title: "Keep in touch",
     kana: "きーぷいんたっち",
-    category: "ユニット・ソロ",
-    release: "36th Single 通常盤 c/w",
+    category: "軍団",
+    release: "36th チートデイ",
     year: "2024年",
     generations: ["3期生", "4期生", "5期生"],
-    gundan: "",
+    gundan: "楓さん正そう軍団",
     center: [],
     formation: [
       ["佐藤楓", "冨里奈央", "中西アルノ", "林瑠奈","松尾美佑"]
@@ -8498,7 +8498,7 @@ const songs = [
     title: "夕陽は何色か？",
     kana: "ゆうひはなにいろか",
     category: "ユニット・ソロ",
-    release: "37th Single Type-B c/w",
+    release: "37th 歩道橋",
     year: "2024年",
     generations: ["3期生", "4期生","5期生"],
     gundan: "",
@@ -8512,7 +8512,7 @@ const songs = [
     title: "世界一のダイヤモンド",
     kana: "せかいいちのだいやもんど",
     category: "ユニット・ソロ",
-    release: "37th Single Type-C c/w",
+    release: "37th 歩道橋",
     year: "2024年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8526,7 +8526,7 @@ const songs = [
     title: "乃木坂饅頭",
     kana: "のぎざかまんじゅう",
     category: "ユニット・ソロ",
-    release: "37th Single Type-D c/w",
+    release: "37th 歩道橋",
     year: "2024年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8540,7 +8540,7 @@ const songs = [
     title: "雪が降る日にまた会おう",
     kana: "ゆきがふるひにまたあおう",
     category: "ユニット・ソロ",
-    release: "37th Single 通常盤 c/w",
+    release: "37th 歩道橋",
     year: "2024年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8557,7 +8557,7 @@ const songs = [
     title: "懐かしさの先",
     kana: "なつかしさのさき",
     category: "ユニット・ソロ",
-    release: "38th Single Type-A c/w",
+    release: "38th ネーブルオレンジ",
     year: "2025年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8574,7 +8574,7 @@ const songs = [
     title: "100日目",
     kana: "ひゃくにちめ",
     category: "ユニット・ソロ",
-    release: "38th Single Type-B c/w",
+    release: "38th ネーブルオレンジ",
     year: "2025年",
     generations: ["3期生"],
     gundan: "",
@@ -8588,7 +8588,7 @@ const songs = [
     title: "天空の豆の木",
     kana: "てんくうのまめのき",
     category: "ユニット・ソロ",
-    release: "38th Single Type-D c/w",
+    release: "38th ネーブルオレンジ",
     year: "2025年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8602,7 +8602,7 @@ const songs = [
     title: "キスのシルエット",
     kana: "きすのしるえっと",
     category: "ユニット・ソロ",
-    release: "38th Single 通常盤 c/w",
+    release: "38th ネーブルオレンジ",
     year: "2025年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8617,7 +8617,7 @@ const songs = [
     title: "真夏日よ",
     kana: "まなつびよ",
     category: "ユニット・ソロ",
-    release: "39th Single Type-B c/w",
+    release: "39th Same numbers",
     year: "2025年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8633,7 +8633,7 @@ const songs = [
     title: "あの頃におかえり",
     kana: "あのころにおかえり",
     category: "ユニット・ソロ",
-    release: "39th Single Type-C c/w",
+    release: "39th Same numbers",
     year: "2025年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8647,7 +8647,7 @@ const songs = [
     title: "ってかさ",
     kana: "ってかさ",
     category: "ユニット・ソロ",
-    release: "39th Single 通常盤 c/w",
+    release: "39th Same numbers",
     year: "2025年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8661,7 +8661,7 @@ const songs = [
     title: "君と猫",
     kana: "きみとねこ",
     category: "ユニット・ソロ",
-    release: "39th Single Type-C c/w",
+    release: "39th Same numbers",
     year: "2025年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8676,7 +8676,7 @@ const songs = [
     title: "新宿バックオフ",
     kana: "しんじゅくばっくおふ",
     category: "ユニット・ソロ",
-    release: "40th Single Type-B c/w",
+    release: "40th ビリヤニ",
     year: "2025年",
     generations: ["5期生"],
     gundan: "",
@@ -8690,7 +8690,7 @@ const songs = [
     title: "Spark a revolution!",
     kana: "すぱーくあれぼりゅーしょん",
     category: "ユニット・ソロ",
-    release: "40th Single Type-C c/w",
+    release: "40th ビリヤニ",
     year: "2025年",
     generations: ["4期生", "5期生", "6期生"],
     gundan: "",
@@ -8704,7 +8704,7 @@ const songs = [
     title: "夢の匂い",
     kana: "ゆめのにおい",
     category: "ユニット・ソロ",
-    release: "40th Single Type-D c/w",
+    release: "40th ビリヤニ",
     year: "2025年",
     generations: ["3期生"],
     gundan: "",
@@ -8719,7 +8719,7 @@ const songs = [
     title: "年齢の境界線",
     kana: "ねんれいのきょうかいせん",
     category: "ユニット・ソロ",
-    release: "41st Single Type-C c/w",
+    release: "41st 最後に階段を駆け上がったのはいつだ",
     year: "2026年",
     generations: ["5期生", "6期生"],
     gundan: "",
@@ -8733,7 +8733,7 @@ const songs = [
     title: "パシフィック・リーグに連れてって",
     kana: "ぱしふぃっくりーぐにつれてって",
     category: "ユニット・ソロ",
-    release: "41st Single Type-D c/w",
+    release: "41st 最後に階段を駆け上がったのはいつだ",
     year: "2026年",
     generations: ["4期生", "5期生", "6期生"],
     gundan: "",
@@ -8747,7 +8747,7 @@ const songs = [
     title: "もう一つの太陽",
     kana: "もうひとつのたいよう",
     category: "ユニット・ソロ",
-    release: "41st Single 通常盤 c/w",
+    release: "41st 最後に階段を駆け上がったのはいつだ",
     year: "2026年",
     generations: ["3期生"],
     gundan: "",
@@ -8761,7 +8761,7 @@ const songs = [
     title: "君ばかり",
     kana: "きみばかり",
     category: "ユニット・ソロ",
-    release: "41st Single 通常盤 c/w",
+    release: "41st 最後に階段を駆け上がったのはいつだ",
     year: "2026年",
     generations: ["3期生", "4期生", "5期生"],
     gundan: "",
@@ -8777,7 +8777,7 @@ const songs = [
     title: "Kissのタイミング",
     kana: "きすのたいみんぐ",
     category: "ユニット・ソロ",
-    release: "42nd Single Type-B c/w",
+    release: "42nd 是非に及ばず",
     year: "2026年",
     generations: ["5期生"],
     gundan: "",
@@ -8791,7 +8791,7 @@ const songs = [
     title: "ひとつ手前のインターチェンジ",
     kana: "ひとつてまえのいんたーちぇんじ",
     category: "ユニット・ソロ",
-    release: "42nd Single Type-C c/w",
+    release: "42nd 是非に及ばず",
     year: "2026年",
     generations: ["4期生", "5期生"],
     gundan: "",
@@ -8805,7 +8805,7 @@ const songs = [
     title: "おまえら",
     kana: "おまえら",
     category: "ユニット・ソロ",
-    release: "42nd Single Type-D c/w",
+    release: "42nd 是非に及ばず",
     year: "2026年",
     generations: ["5期生"],
     gundan: "",
@@ -8819,7 +8819,7 @@ const songs = [
     title: "告白したい病",
     kana: "こくはくしたいびょう",
     category: "ユニット・ソロ",
-    release: "42nd Single Type-D c/w",
+    release: "42nd 是非に及ばず",
     year: "2026年",
     generations: ["3期生", "4期生", "5期生","6期生"],
     gundan: "",
@@ -8835,7 +8835,7 @@ const songs = [
     title: "不文律",
     kana: "ふぶんりつ",
     category: "ユニット・ソロ",
-    release: "43rd Single Type-B c/w",
+    release: "43rd 君ロス",
     year: "2026年",
     generations: ["4期生"],
     gundan: "",
@@ -8849,7 +8849,7 @@ const songs = [
     title: "こんな日曜日に…",
     kana: "こんなにちようびに",
     category: "ユニット・ソロ",
-    release: "43rd Single Type-C c/w",
+    release: "43rd 君ロス",
     year: "2026年",
     generations: ["4期生", "5期生", "6期生"],
     gundan: "",
@@ -8862,8 +8862,8 @@ const songs = [
   {
     title: "キスのイニシアティブ",
     kana: "きすのいにしあてぃぶ",
-    category: "ユニット・ソロ",
-    release: "43rd Single Type-D c/w",
+    category: "軍団",
+    release: "43rd 君ロス",
     year: "2026年",
     generations: ["5期生", "6期生"],
     gundan: "あーや軍団",
@@ -8877,7 +8877,7 @@ const songs = [
     title: "Miss Tiara",
     kana: "みすてぃあら",
     category: "ユニット・ソロ",
-    release: "43rd Single 通常盤 c/w",
+    release: "43rd 君ロス",
     year: "2026年",
     generations: ["4期生", "5期生", "6期生"],
     gundan: "",
@@ -8887,12 +8887,12 @@ const songs = [
     ],
     total: 5
   },
-// 29thシングル ユニット曲
+// 31stシングル ユニット曲
   {
     title: "アトノマツリ",
     kana: "あとのまつり",
     category: "ユニット・ソロ",
-    release: "31st Single 通常盤 c/w",
+    release: "31st ここにはないもの",
     year: "2022年",
     generations: ["4期生"],
     gundan: "",
@@ -8907,7 +8907,7 @@ const songs = [
     title: "命の冒涜",
     kana: "いのちのぼうとく",
     category: "ユニット・ソロ",
-    release: "33rd Single Type-D c/w",
+    release: "33rd おひとりさま天国",
     year: "2023年",
     generations: ["4期生", "5期生"],
     gundan: "",
