@@ -2398,49 +2398,7 @@ const songs = [
     ],
     "total": 17
   },
-  {
-    "title": "不等号",
-    "kana": "ふとうごう",
-    "year": "2016年",
-    "category": "アンダー",
-    "release": "14th ハルジオンが咲く頃",
-    "generations": [
-      "1期生",
-      "2期生"
-    ],
-    "center": [
-      "中元日芽香"
-    ],
-    "formation": [
-      [
-        "斉藤優里",
-        "寺田蘭世",
-        "中元日芽香",
-        "北野日奈子",
-        "樋口日奈"
-      ],
-      [
-        "伊藤かりん",
-        "川村真洋",
-        "中田花奈",
-        "新内眞衣",
-        "能條愛未"
-      ],
-      [
-        "斎藤ちはる",
-        "渡辺みり愛",
-        "鈴木絢音",
-        "山崎怜奈",
-        "佐々木琴子",
-        "相楽伊織",
-        "川後陽菜",
-        "和田まあや",
-        "伊藤純奈"
-      ]
-    ],
-    "total": 19
-  },
-  {
+    {
     "title": "遥かなるブータン",
     "kana": "はるかなるぶーたん",
     "year": "2016年",
@@ -7787,7 +7745,7 @@ const songs = [
   },
   {
     "title": "Wilderness world",
-    "kana": "わいるだねすわーるど",
+    "kana": "うぃるだねすわーるど",
     "year": "2021年",
     "category": "カップリング・アルバム",
     "release": "26th 僕は僕を好きになる",
@@ -8916,5 +8874,345 @@ const songs = [
       ["小川彩", "奥田いろは", "柴田柚菜", "菅原咲月", "冨里奈央", "中西アルノ", "松尾美佑"]
     ],
     total: 7
+  },
+  // 2ndアルバム『それぞれの椅子』 Type-B 収録（ユニット曲）
+  {
+    title: "Threefold choice",
+    kana: "すりーふぉーるどちょいす",
+    category: "ユニット・ソロ",
+    release: "2nd Album『それぞれの椅子』",
+    year: "2016年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["齋藤飛鳥", "星野みなみ", "堀未央奈"]
+    ],
+    total: 3
+  },
+// 4thアルバム『今が思い出になるまで』 リード曲
+  {
+    title: "ありがちな恋愛",
+    kana: "ありがちなれんあい",
+    category: "ユニット・ソロ",
+    release: "4th AL 今が思い出になるまで",
+    year: "2019年",
+    generations: ["1期生", "2期生", "3期生"],
+    gundan: "",
+    center: ["齋藤飛鳥", "白石麻衣"],
+    formation: [
+      ["生田絵梨花", "大園桃子", "齋藤飛鳥", "白石麻衣", "山下美月", "与田祐希"],
+      ["桜井玲香", "堀未央奈", "星野みなみ", "梅澤美波", "秋元真夏", "松村沙友理", "高山一実"],
+      ["衛藤美彩", "伊藤理々杏", "佐藤楓", "若月佑美", "新内眞衣", "斉藤優里", "井上小百合"]
+    ],
+    total: 20
+  },
+// 14thシングル 全タイプ共通カップリング（アンダー曲）
+  {
+    title: "不等号",
+    kana: "ふとうごう",
+    category: "アンダー曲",
+    release: "14th ハルジオンが咲く頃",
+    year: "2016年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: ["中元日芽香"],
+    formation: [
+      ["斉藤優里", "寺田蘭世", "中元日芽香", "北野日奈子", "樋口日奈"],
+      ["伊藤かりん", "川村真洋", "中田花奈", "新内眞衣", "能條愛未"],
+      ["斎藤ちはる", "渡辺みり愛", "鈴木絢音", "山崎怜奈", "佐々木琴子", "相楽伊織", "川後陽菜", "和田まあや"]
+    ],
+    total: 18
+  },
+// Best Album『Time flies』 Disc 3 収録（アンダー曲）
+  {
+    title: "Hard to say",
+    kana: "はーどとぅせい",
+    category: "アンダー曲",
+    release: "Best Album『Time flies』",
+    year: "2021年",
+    generations: ["1期生", "2期生", "3期生", "4期生"],
+    gundan: "",
+    center: ["齋藤飛鳥"],
+    formation: [
+      ["新内眞衣", "星野みなみ", "岩本蓮加", "齋藤飛鳥", "久保史緒里", "林瑠奈", "柴田柚菜"],
+      ["阪口珠美", "金川紗耶", "伊藤理々杏", "鈴木絢音", "北野日奈子", "樋口日奈", "松尾美佑", "梅澤美波", "山崎怜奈"],
+      ["中村麗乃", "佐藤楓", "向井葉月", "矢久保美緒", "弓木奈於", "北川悠理", "黒見明香", "佐藤璃果", "吉田綾乃クリスティー", "和田まあや"]
+    ],
+total: 26
+  },
+// Best Album『Time flies』 Disc 3 収録（生田絵梨花 ソロ曲）
+  {
+    title: "歳月の轍",
+    kana: "ときのわだち",
+    category: "ユニット・ソロ",
+    release: "Best Album『Time flies』",
+    year: "2021年",
+    generations: ["1期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["生田絵梨花"]
+    ],
+    total: 1
+  },
+// Best Album『Time flies』 Disc 3 収録（新内眞衣 ソロ曲）
+  {
+    title: "あなたからの卒業",
+    kana: "あなたからのそつぎょう",
+    category: "ユニット・ソロ",
+    release: "Best Album『Time flies』",
+    year: "2021年",
+    generations: ["2期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["新内眞衣"]
+    ],
+    total: 1
+  },
+// 1st Album『透明な色』 収録曲
+  {
+    title: "誰かは味方",
+    kana: "だれかはみかた",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["衛藤美彩", "桜井玲香", "若月佑美"]
+    ],
+    total: 3
+  },
+  {
+    title: "革命の馬",
+    kana: "かくめいのうま",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["秋元真夏", "白石麻衣", "高山一実", "橋本奈々未", "深川麻衣", "松村沙友理"]
+    ],
+    total: 6
+  },
+  {
+    title: "僕がいる場所",
+    kana: "ぼくがいるばしょ",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: ["生田絵梨花"],
+    formation: [
+      ["秋元真夏", "生田絵梨花", "生駒里奈", "衛藤美彩", "斎藤ちはる", "桜井玲香", "白石麻衣", "高山一実", "西野七瀬", "橋本奈々未", "深川麻衣", "星野みなみ", "堀未央奈", "松井玲奈", "松村沙友理", "若月佑美"]
+    ],
+    total: 16
+  },
+  {
+    title: "あなたのために弾きたい",
+    kana: "あなたのためにひきたい",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生"],
+    gundan: "",
+    center: ["生田絵梨花"],
+    formation: [
+      ["生田絵梨花"]
+    ],
+    total: 1
+  },
+  {
+    title: "傾斜する",
+    kana: "けいしゃする",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生", "2期生"],
+    gundan: "こじ坂46",
+    center: ["小嶋陽菜"],
+    formation: [
+      ["生駒里奈", "伊藤純奈", "川後陽菜", "川村真洋", "小嶋陽菜", "斉藤優里", "相楽伊織", "佐々木琴子", "鈴木絢音", "寺田蘭世", "中田花奈", "永島聖羅", "能條愛未", "山崎怜奈", "渡辺みり愛", "和田まあや"]
+    ],
+    total: 16
+  },
+  {
+    title: "なぞの落書き",
+    kana: "なぞのらくがき",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["齋藤飛鳥", "星野みなみ", "堀未央奈"]
+    ],
+    total: 3
+  },
+  {
+    title: "自由の彼方",
+    kana: "じゆうのかなた",
+    category: "アンダー曲",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: ["井上小百合"],
+    formation: [
+      ["伊藤かりん", "伊藤純奈", "伊藤万理華", "井上小百合", "川後陽菜", "川村真洋", "北野日奈子", "齋藤飛鳥", "斉藤優里", "相楽伊織", "佐々木琴子", "新内眞衣", "鈴木絢音", "寺田蘭世", "中田花奈", "中元日芽香", "永島聖羅", "能條愛未", "畠中清羅", "樋口日奈", "山崎怜奈", "渡辺みり愛", "和田まあや"]
+    ],
+    total: 23
+  },
+  {
+    title: "ひとりよがり",
+    kana: "ひとりよがり",
+    category: "ユニット・ソロ",
+    release: "1st Album『透明な色』",
+    year: "2015年",
+    generations: ["1期生"],
+    gundan: "",
+    center: ["西野七瀬"],
+    formation: [
+      ["西野七瀬"]
+    ],
+    total: 1
+  },
+
+  // 2nd Album『それぞれの椅子』 収録曲
+  {
+    title: "失恋したら、顔を洗え！",
+    kana: "しつれんしたら、かおをあらえ！",
+    category: "ユニット・ソロ",
+    release: "2nd Album『それぞれの椅子』",
+    year: "2016年",
+    generations: ["1期生"],
+    gundan: "乃木團",
+    center: [],
+    formation: [
+      ["川村真洋", "齋藤飛鳥", "中田花奈", "中元日芽香", "永島聖羅", "能條愛未", "深川麻衣", "若月佑美"]
+    ],
+    total: 8
+  },
+  {
+    title: "環状六号線",
+    kana: "かんじょうろくごうせん",
+    category: "ユニット・ソロ",
+    release: "2nd Album『それぞれの椅子』",
+    year: "2016年",
+    generations: ["1期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["生駒里奈", "伊藤万理華", "井上小百合"]
+    ],
+    total: 3
+  },
+  {
+    title: "口約束",
+    kana: "くちやくそく",
+    category: "ユニット・ソロ",
+    release: "2nd Album『それぞれの椅子』",
+    year: "2016年",
+    generations: ["1期生"],
+    gundan: "女子校カルテット",
+    center: [],
+    formation: [
+      ["秋元真夏", "桜井玲香", "中田花奈", "若月佑美"]
+    ],
+    total: 4
+  },
+// 4th Album『今が思い出になるまで』 収録曲
+  {
+    title: "もし君がいなければ",
+    kana: "もしきみがいなければ",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["1期生"],
+    gundan: "",
+    center: ["衛藤美彩"],
+    formation: [
+      ["衛藤美彩"]
+    ],
+    total: 1
+  },
+  {
+    title: "頬杖をついては眠れない",
+    kana: "ほおづえをついてはねむれない",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["1期生", "2期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["秋元真夏", "斉藤優里", "白石麻衣", "新内眞衣", "高山一実"]
+    ],
+    total: 5
+  },
+  {
+    title: "ぼっち党",
+    kana: "ぼっちとう",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["1期生", "3期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["生田絵梨花", "久保史緒里", "桜井玲香"]
+    ],
+    total: 3
+  },
+  {
+    title: "さゆりんご募集中",
+    kana: "さゆりんごぼしゅうちゅう",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["1期生", "2期生"],
+    gundan: "さゆりんご軍団",
+    center: ["松村沙友理"],
+    formation: [
+      ["伊藤かりん", "佐々木琴子", "寺田蘭世", "松村沙友理"]
+    ],
+    total: 4
+  },
+  {
+    title: "ゴルゴンゾーラ",
+    kana: "ごるごんぞーら",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["2期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["北野日奈子", "堀未央奈", "渡辺みり愛"]
+    ],
+    total: 3
+  },
+  {
+    title: "もうすぐ〜ザンビ伝説〜",
+    kana: "もうすぐ〜ざんびでんせつ〜",
+    category: "ユニット・ソロ",
+    release: "4th Album『今が思い出になるまで』",
+    year: "2019年",
+    generations: ["1期生", "2期生", "3期生"],
+    gundan: "",
+    center: [],
+    formation: [
+      ["大園桃子", "久保史緒里", "齋藤飛鳥", "堀未央奈", "星野みなみ", "山下美月", "与田祐希"],
+      ["新内眞衣", "中村麗乃", "秋元真夏", "伊藤純奈", "伊藤理々杏", "岩本蓮加", "梅澤美波"],
+      ["渡辺みり愛", "吉田綾乃クリスティー", "向井葉月", "寺田蘭世", "鈴木絢音", "佐藤楓", "阪口珠美"]
+    ],
+    total: 21
   },
 ];
